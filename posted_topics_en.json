@@ -1,6 +1,5 @@
 {
   "Passive Income Investing": [
-    "Chart Your Path to Financial Independence: Setting Realistic Returns and Automating Your Income",
     "Adapting Your Investment Strategy Through the Ages: From Growth to Stability",
     "From Accumulation to Distribution: Crafting Your Passive Income Withdrawal Plan Amidst Market Shifts",
     "Navigating High Mortgage Rates: Direct Real Estate, REITs, and Stable Income Strategies",
@@ -49,7 +48,8 @@
     "Building Passive Income: Navigating Market Swings with Smart ETFs",
     "Building Steady Passive Income: Dividends, DRIPs, and Smart ETFs",
     "Build Steady Income: Smart Dividends and Tax Advantages",
-    "Navigating Market Shifts and Steady Income Strategies"
+    "Navigating Market Shifts and Steady Income Strategies",
+    "Navigating Market Shifts with Healthcare and Stable ETFs"
   ],
   "World News Simplified": [
     "AI Company Intercepts Attempt to Design Biological Weapons",
@@ -104,7 +104,6 @@
     "NSA Warns OpenAI and Google Findings Threaten Global Encryption"
   ],
   "Wellness and Self-Care": [
-    "The Simple Nightly Brain Dump That Cuts Sleep Onset Time for Anxious Thinkers",
     "The April 19, 2026 Report: How to Protect Your Bone Health While on GLP-1s for Weight Loss",
     "The US Supplement Surge: 80% of Americans Take Them, But Only a Handful Deliver Widespread Gains",
     "The Humble Sardine: How One Can Delivers 100% Daily B12 and Unexpected Longevity Benefits",
@@ -153,7 +152,8 @@
     "Is 10 Hours of Sleep Too Much? Understanding Long Sleep",
     "Protecting Bones on GLP-1s: New Study on Osteoporosis, Gout Risks",
     "Strengthen Your Glutes: A 7-Day Frog Pump Bodyweight Experiment",
-    "Why 147,000 Adults on Ozempic and Wegovy Need to Watch Their Bones"
+    "Why 147,000 Adults on Ozempic and Wegovy Need to Watch Their Bones",
+    "What Elective Full-Body MRI Scans Actually Reveal in Healthy Adults"
   ],
   "Travel & Hidden Gems": [
     "Explore Galle Fort's Ancient Walls, Valletta's Baroque Balconies, and Merida's Pastel Streets",
@@ -208,7 +208,6 @@
     "Madagascar Lemurs, Miami Art Basel, and Seattle Green Spaces"
   ],
   "Philosophy for Modern Life": [
-    "The Polished LinkedIn Profile and Martha Nussbaum's Wider Path to a Full Life",
     "Bertrand Russell's Case for the Unproductive Saturday Morning",
     "The 78% Rule: Simone de Beauvoir on Writing Your Own Life Script, Not Society's",
     "Laozi and the Unforced Door: Why Your Next Big Task Needs Less Pushing, More Flow",
@@ -257,14 +256,12 @@
     "Gottfried Leibniz: Beyond Rules, How Wisdom and Love Define Justice",
     "Gottfried Leibniz: When Company Policy Isn't Enough for True Justice",
     "Laozi's Wu Wei: Less Effort, More Flow When Work Stress Builds",
-    "How Ibn Khaldun Explains Why Your Career Path Keeps Shifting"
+    "How Ibn Khaldun Explains Why Your Career Path Keeps Shifting",
+    "How Gottfried Leibniz Shapes Your Choices in the Courtroom of Life"
   ],
   "_meta": {
-    "investing_progress": 110,
+    "investing_progress": 111,
     "recent_tickers": [
-      "SPLV",
-      "FVD",
-      "PFF",
       "SCHD",
       "USMV",
       "VOO",
@@ -276,7 +273,10 @@
       "IEMG",
       "IYH",
       "VNQ",
-      "SCHD"
+      "SCHD",
+      "XLV",
+      "IWM",
+      "TIP"
     ],
     "recent_destinations": [
       "Valletta, Malta",
@@ -342,12 +342,12 @@
     ],
     "recent_openings": {
       "Passive Income Investing": [
-        "Sitting down with your morning coffee, you might glance at the financial headlines and see reports of a 'market correction'. This news can make even seasoned investors feel uneasy. When the market is volatile, it is natu",
         "Understanding how to generate a reliable stream of passive income can transform your financial future. It is not about getting rich overnight. Instead, it involves making smart, long-term choices that build wealth consis",
         "After years of diligent saving, Mark finally decided to take the leap into investing, driven by the dream of a future where his money worked for him. He remembered the first time he saw a small dividend payment appear in",
         "How can you make your money work harder for you, even if you are just starting out? Passive income investing is a powerful way to build wealth over time, allowing your investments to generate earnings with minimal ongoin",
         "Making your money grow for you, consistently, is a fundamental goal for many. This pursuit often leads to exploring passive income strategies, which are simpler than they sound for the long-term investor. Understanding D",
-        "Understanding Dividend Irrelevance Theory Many people assume that receiving a cash dividend puts extra money straight into your pocket without any trade-offs. In reality, Dividend Irrelevance Theory suggests that a compa"
+        "Understanding Dividend Irrelevance Theory Many people assume that receiving a cash dividend puts extra money straight into your pocket without any trade-offs. In reality, Dividend Irrelevance Theory suggests that a compa",
+        "Decoding Dividend Irrelevance Theory in Volatile Markets Sitting at a wooden kitchen table under the warm glow of a brass desk lamp, you review your brokerage account statement while the quiet of early evening settles in"
       ],
       "World News Simplified": [
         "The US moves to blacklist Singaporean AI company Megaspeed over allegations of funneling Nvidia chips to China. Ukrainian drones sink a Russian warship in a Libyan port, escalating the conflict far from Ukraine. COP31 cl",
@@ -358,12 +358,12 @@
         "Tech Giants Urge Encryption Upgrades After NSA Warning Engineers at major technology firms recently uncovered unexpected technical flaws that could undermine the mathematical locks protecting global digital infrastructur"
       ],
       "Wellness and Self-Care": [
-        "Imagine a bright, sunny afternoon. You step outside, feel the warmth on your skin, and take a deep breath. This simple act of basking in sunlight does more than just lift your spirits. It initiates a crucial process in y",
         "Are GLP-1 agonist drugs like Ozempic and Wegovy linked to bone health issues? Recent research has raised this possibility, linking these popular medications to conditions such as osteoporosis and gout. This information i",
         "Sarah loved her weekends. After a demanding week at work, her absolute favorite thing was to sleep in, often until noon. She'd crawl out of bed feeling sluggish, telling herself she just hadn't gotten enough sleep during",
         "Imagine you have started a new medication, one that promises significant changes for your health, perhaps managing type 2 diabetes or aiding in weight loss. You are beginning to feel the benefits, noticing positive shift",
         "Do you want to build stronger glutes using just your bodyweight? The frog pump exercise offers an effective way to target these crucial muscles without needing any gym equipment. Why Your Glutes Matter Your gluteal muscl",
-        "What the 2026 Bone Health Study Actually Found The blue digital scale in the bathroom glowed, displaying a number that finally felt right after months of anticipation. For millions of people managing chronic health condi"
+        "What the 2026 Bone Health Study Actually Found The blue digital scale in the bathroom glowed, displaying a number that finally felt right after months of anticipation. For millions of people managing chronic health condi",
+        "A patient lies motionless on a padded motorized bed, slowly sliding backward into the illuminated cylinder of an elective MRI scanner while soft foam earplugs muffle the rhythmic clanking of the magnets. Minutes later, t"
       ],
       "Travel & Hidden Gems": [
         "Many travelers believe that a truly memorable trip is measured by how many famous landmarks they can check off a list. This approach, however, often overlooks the profound joy of truly immersing yourself in a destination",
@@ -374,41 +374,41 @@
         "Antananarivo and Andasibe, Madagascar Nearly half of the world is home to unique fauna, but Madagascar stands completely alone in its evolutionary history. Every single species of wild lemur on the planet lives on this m"
       ],
       "Philosophy for Modern Life": [
-        "Imagine a common scenario: you are in a team meeting, and your manager outlines a new policy for project allocation. On paper, it is efficient, designed to maximize profits. However, as the details unfold, you realize th",
         "Imagine carefully tending a garden, expecting vibrant roses, but instead, you get resilient, wild daisies. Or think about planning a meticulous career path, only to find yourself on an unexpected detour. Life rarely unfo",
         "Many of us believe that justice is primarily about following the law. We trust that if rules are clear and consistently applied, fairness will prevail. Yet, how often do we encounter situations where something is perfect",
         "When faced with a difficult decision, especially one where the official rules feel inadequate or even wrong, many of us wrestle with what to do. Perhaps a company policy seems to prioritize profit over people, or an unwr",
         "Do you feel constantly pressured to do more, push harder, and be perpetually busy? Many of us wrestle with an exhausting cycle of deadlines, social commitments, and the relentless hum of digital notifications. This const",
-        "When you look back at your professional life, you might notice that your career has rarely followed a straight line. Many of us jump between different industries, unexpected job losses, or sudden pivots brought on by eco"
+        "When you look back at your professional life, you might notice that your career has rarely followed a straight line. Many of us jump between different industries, unexpected job losses, or sudden pivots brought on by eco",
+        "Many people assume that sorting out a major workplace dispute simply means following the employee handbook word for word. Yet, legal codes and company rulebooks often miss the messy reality of human relationships. Gottfr"
       ]
     },
     "last_opening_style": {
-      "Passive Income Investing": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
+      "Passive Income Investing": "Open by describing one specific tangible detail (a place, an object, a time of day, a routine) that grounds the topic immediately.",
       "World News Simplified": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
-      "Wellness and Self-Care": "Open by describing one specific tangible detail (a place, an object, a time of day, a routine) that grounds the topic immediately.",
+      "Wellness and Self-Care": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
       "Travel & Hidden Gems": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
-      "Philosophy for Modern Life": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead."
+      "Philosophy for Modern Life": "Open with a common belief about the topic and, in the next sentence, show where it falls short."
     },
     "last_sentence_rhythm": {
-      "Passive Income Investing": "Deliberately alternate between very short sentences and longer explanatory ones.",
+      "Passive Income Investing": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
       "World News Simplified": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
-      "Wellness and Self-Care": "Deliberately alternate between very short sentences and longer explanatory ones.",
+      "Wellness and Self-Care": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
       "Travel & Hidden Gems": "Deliberately alternate between very short sentences and longer explanatory ones.",
-      "Philosophy for Modern Life": "Favor longer, flowing sentences that connect ideas together, while staying clear."
+      "Philosophy for Modern Life": "Deliberately alternate between very short sentences and longer explanatory ones."
     },
     "last_structure": {
-      "Passive Income Investing": "Order: Investing Concept → New Asset Spotlight → Market News → ETF Picks, where the ETF picks explicitly follow from the market news just discussed. Each part under its own <h2> with a fresh heading. Present the 3 ETF picks as short paragraphs, not a bullet list.",
-      "Philosophy for Modern Life": "Layout: one idea, three situations. Explain the thinker's core idea briefly, then apply it to three different concrete modern situations, each under its own <h2>.",
+      "Passive Income Investing": "Order: Investing Concept first (connect it to today's market in one line) → Market News → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a fresh heading.",
+      "Philosophy for Modern Life": "Layout: problem first. Open with a specific, relatable modern situation, then bring in the thinker as an unexpected answer to it, then show where the idea is limited or where critics push back. Use <h2> sections.",
       "Travel & Hidden Gems": "Layout: three equal destinations.\n- One short connecting idea, then each of the 3 destinations under its own <h2> (destination name in the heading).\n- For each: what makes it special, one or two specific named neighborhoods or landmarks, how to get there, one practical tip, plus a short practical block covering safety level for travelers and approximate cost level (a meal and a night's stay as ranges). Title that block differently for each destination, or fold it into the paragraph.",
       "World News Simplified": "Layout: one lead story, then briefs.\n1. Open straight into the single most important story and give it roughly half the post under its own <h2>, with real context and background.\n2. Then an <h2> for shorter briefs: 2-4 other stories, each as its own <h3> with 1 short paragraph.\n3. End with one short paragraph (no heading) on what to watch in the coming days. No numbered headline list in this layout.",
-      "Wellness and Self-Care": "Layout: deep dive. Explain what the new research or trend actually found (only as described in the source summary), what it does NOT show, and how to apply it, each under its own <h2>."
+      "Wellness and Self-Care": "Layout: belief vs evidence. Open with what most people assume about this topic, then use <h2> sections to walk through what the evidence actually suggests and what a sensible person could do differently."
     },
     "last_posted_at": {
-      "Passive Income Investing": "2026-12-03T13:13:46",
-      "Philosophy for Modern Life": "2026-12-02T08:42:47",
+      "Passive Income Investing": "2026-12-04T19:47:23",
+      "Philosophy for Modern Life": "2026-12-04T19:46:51",
       "Travel & Hidden Gems": "2026-12-03T13:14:18",
       "World News Simplified": "2026-12-03T13:14:35",
-      "Wellness and Self-Care": "2026-12-02T08:42:32"
+      "Wellness and Self-Care": "2026-12-04T19:45:48"
     }
   }
 }
