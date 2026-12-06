@@ -1,6 +1,5 @@
 {
   "Passive Income Investing": [
-    "Adapting Your Investment Strategy Through the Ages: From Growth to Stability",
     "From Accumulation to Distribution: Crafting Your Passive Income Withdrawal Plan Amidst Market Shifts",
     "Navigating High Mortgage Rates: Direct Real Estate, REITs, and Stable Income Strategies",
     "Expanding Your Income Horizon: Understanding Alternative Investments and Energy Partnerships",
@@ -49,7 +48,8 @@
     "Building Steady Passive Income: Dividends, DRIPs, and Smart ETFs",
     "Build Steady Income: Smart Dividends and Tax Advantages",
     "Navigating Market Shifts and Steady Income Strategies",
-    "Navigating Market Shifts with Healthcare and Stable ETFs"
+    "Navigating Market Shifts with Healthcare and Stable ETFs",
+    "Navigating AI Doubts and Fed Decisions for Steady Income"
   ],
   "World News Simplified": [
     "From Nairobi's Markets to Kyiv's Freezing Homes, The Global Cost of Living Squeeze",
@@ -156,7 +156,6 @@
     "Why Caroline and Others Keep Wegovy Use a Secret From Partners"
   ],
   "Travel & Hidden Gems": [
-    "Uncovering Tirane's Pastel Towers, Bishkek's Soviet Chic, and Baja's Architectural Wineries",
     "Biking Island Bridges and Sipping Gesha Beneath Volcanoes: Three Understated Global Escapes",
     "Wander Porto's Tiled Lanes, Taipei's Neon Markets, and Mexico City's Artful Alleys",
     "Chase Dragon Bridges in Slovenia, Ride Escalators Through Colombian Art, and Discover Vietnam's Golden Hands",
@@ -205,10 +204,10 @@
     "Veracruz's Forgotten Pyramids, Transylvania's Fortified Villages, Da Lat's Cool Climate",
     "Riverside Cottages, Ancient Caves, and Japanese Farmhouses: Serene Heritage Escapes",
     "Madagascar Lemurs, Miami Art Basel, and Seattle Green Spaces",
-    "Three Lakeside Cottages, Hot Springs, and Historic Alpine Towns"
+    "Three Lakeside Cottages, Hot Springs, and Historic Alpine Towns",
+    "Loreto, Da Lat, and Muskoka: Three Escapes Worth Planning Around"
   ],
   "Philosophy for Modern Life": [
-    "Bertrand Russell's Case for the Unproductive Saturday Morning",
     "The 78% Rule: Simone de Beauvoir on Writing Your Own Life Script, Not Society's",
     "Laozi and the Unforced Door: Why Your Next Big Task Needs Less Pushing, More Flow",
     "William James and the First Slip: Why Your Brain Makes New Habits Hard to Keep",
@@ -257,14 +256,12 @@
     "Gottfried Leibniz: When Company Policy Isn't Enough for True Justice",
     "Laozi's Wu Wei: Less Effort, More Flow When Work Stress Builds",
     "How Ibn Khaldun Explains Why Your Career Path Keeps Shifting",
-    "How Gottfried Leibniz Shapes Your Choices in the Courtroom of Life"
+    "How Gottfried Leibniz Shapes Your Choices in the Courtroom of Life",
+    "Gottfried Leibniz and the Cost of Your Office Group Chat"
   ],
   "_meta": {
-    "investing_progress": 111,
+    "investing_progress": 112,
     "recent_tickers": [
-      "SCHD",
-      "USMV",
-      "VOO",
       "VTI",
       "VXUS",
       "XLU",
@@ -276,12 +273,12 @@
       "SCHD",
       "XLV",
       "IWM",
-      "TIP"
+      "TIP",
+      "NOBL",
+      "VYM",
+      "HDV"
     ],
     "recent_destinations": [
-      "Dolomites, Italy",
-      "Tatra Mountains, Poland/Slovakia",
-      "Patagonia, Argentina",
       "Ljubljana, Slovenia",
       "Fukuoka, Japan",
       "Salvador, Brazil",
@@ -338,16 +335,19 @@
       "Seattle, Washington",
       "Muskoka, Canada",
       "Loreto, Mexico",
-      "Da Lat, Vietnam"
+      "Da Lat, Vietnam",
+      "Loreto, Mexico",
+      "Da Lat, Vietnam",
+      "Muskoka, Canada"
     ],
     "recent_openings": {
       "Passive Income Investing": [
-        "Understanding how to generate a reliable stream of passive income can transform your financial future. It is not about getting rich overnight. Instead, it involves making smart, long-term choices that build wealth consis",
         "After years of diligent saving, Mark finally decided to take the leap into investing, driven by the dream of a future where his money worked for him. He remembered the first time he saw a small dividend payment appear in",
         "How can you make your money work harder for you, even if you are just starting out? Passive income investing is a powerful way to build wealth over time, allowing your investments to generate earnings with minimal ongoin",
         "Making your money grow for you, consistently, is a fundamental goal for many. This pursuit often leads to exploring passive income strategies, which are simpler than they sound for the long-term investor. Understanding D",
         "Understanding Dividend Irrelevance Theory Many people assume that receiving a cash dividend puts extra money straight into your pocket without any trade-offs. In reality, Dividend Irrelevance Theory suggests that a compa",
-        "Decoding Dividend Irrelevance Theory in Volatile Markets Sitting at a wooden kitchen table under the warm glow of a brass desk lamp, you review your brokerage account statement while the quiet of early evening settles in"
+        "Decoding Dividend Irrelevance Theory in Volatile Markets Sitting at a wooden kitchen table under the warm glow of a brass desk lamp, you review your brokerage account statement while the quiet of early evening settles in",
+        "Navigating AI Doubts and Fed Decisions for Steady Income Stock markets face two notable hurdles right now. Fresh AI doubts and the Federal Reserve's upcoming decisions on interest rates are creating widespread market jit"
       ],
       "World News Simplified": [
         "Many recent global headlines might seem disparate, but they often reveal underlying tensions and evolving norms across legal, social, and security spheres. From major tech companies facing justice to the quiet human cost",
@@ -366,47 +366,47 @@
         "Why do some people keep taking Wegovy a secret from their partners? Many individuals hide their use of GLP-1 medications like Wegovy from spouses to avoid a series of lectures and protect their emotional privacy. Keeping"
       ],
       "Travel & Hidden Gems": [
-        "Elena zipped up her jacket, the crisp morning air of Krakow's Main Market Square nipping at her cheeks. She watched a horse-drawn carriage clatter past St. Mary's Basilica, its twin towers reaching into a sky just beginn",
         "Travel, at its best, isn't about ticking off landmarks from a list or lounging in generic resorts; it's about finding the pulse of a place, discovering its unique character through specific, often unexpected, encounters.",
         "Imagine standing amidst ancient pyramids, the air quiet save for the rustling leaves, far from the usual tourist bustle. Or perhaps you picture wandering through medieval streets, cobblestones echoing centuries of histor",
         "Amelia ran her hand over the rough-hewn stone wall of her rented cottage, the Delaware River glistening just beyond the porch, a soft mist rising from the water as a bald eagle soared overhead. It was a moment of profoun",
         "Antananarivo and Andasibe, Madagascar Nearly half of the world is home to unique fauna, but Madagascar stands completely alone in its evolutionary history. Every single species of wild lemur on the planet lives on this m",
-        "Most travelers assume a proper winter getaway requires booking an expensive international flight to a crowded European ski chalet. That assumption ignores the incredible seasonal retreats tucked away in North America and"
+        "Most travelers assume a proper winter getaway requires booking an expensive international flight to a crowded European ski chalet. That assumption ignores the incredible seasonal retreats tucked away in North America and",
+        "Standard beach resorts trade in predictable cocktails and sprawling concrete complexes, whereas towns like Loreto on the Sea of Cortez preserve a slower rhythm shaped by centuries of maritime history. Trading a crowded i"
       ],
       "Philosophy for Modern Life": [
-        "Imagine carefully tending a garden, expecting vibrant roses, but instead, you get resilient, wild daisies. Or think about planning a meticulous career path, only to find yourself on an unexpected detour. Life rarely unfo",
         "Many of us believe that justice is primarily about following the law. We trust that if rules are clear and consistently applied, fairness will prevail. Yet, how often do we encounter situations where something is perfect",
         "When faced with a difficult decision, especially one where the official rules feel inadequate or even wrong, many of us wrestle with what to do. Perhaps a company policy seems to prioritize profit over people, or an unwr",
         "Do you feel constantly pressured to do more, push harder, and be perpetually busy? Many of us wrestle with an exhausting cycle of deadlines, social commitments, and the relentless hum of digital notifications. This const",
         "When you look back at your professional life, you might notice that your career has rarely followed a straight line. Many of us jump between different industries, unexpected job losses, or sudden pivots brought on by eco",
-        "Many people assume that sorting out a major workplace dispute simply means following the employee handbook word for word. Yet, legal codes and company rulebooks often miss the messy reality of human relationships. Gottfr"
+        "Many people assume that sorting out a major workplace dispute simply means following the employee handbook word for word. Yet, legal codes and company rulebooks often miss the messy reality of human relationships. Gottfr",
+        "The Mind of a Universal Genius Gottfried Leibniz spent his days writing about calculus, metaphysics, and jurisprudence in the seventeenth and eighteenth centuries. Before he was famous for inventing binary systems and co"
       ]
     },
     "last_opening_style": {
-      "Passive Income Investing": "Open by describing one specific tangible detail (a place, an object, a time of day, a routine) that grounds the topic immediately.",
+      "Passive Income Investing": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead.",
       "World News Simplified": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
       "Wellness and Self-Care": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences.",
-      "Travel & Hidden Gems": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
-      "Philosophy for Modern Life": "Open with a common belief about the topic and, in the next sentence, show where it falls short."
+      "Travel & Hidden Gems": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
+      "Philosophy for Modern Life": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing."
     },
     "last_sentence_rhythm": {
-      "Passive Income Investing": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
+      "Passive Income Investing": "Deliberately alternate between very short sentences and longer explanatory ones.",
       "World News Simplified": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
       "Wellness and Self-Care": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
-      "Travel & Hidden Gems": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
-      "Philosophy for Modern Life": "Deliberately alternate between very short sentences and longer explanatory ones."
+      "Travel & Hidden Gems": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
+      "Philosophy for Modern Life": "Favor short, punchy sentences throughout. Break ideas into small pieces."
     },
     "last_structure": {
-      "Passive Income Investing": "Order: Investing Concept first (connect it to today's market in one line) → Market News → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a fresh heading.",
-      "Philosophy for Modern Life": "Layout: problem first. Open with a specific, relatable modern situation, then bring in the thinker as an unexpected answer to it, then show where the idea is limited or where critics push back. Use <h2> sections.",
-      "Travel & Hidden Gems": "Layout: theme-led comparison.\n- Pick one concrete theme that genuinely links the 3 destinations (e.g. a type of food, a slow-travel style, a season, a transport experience) and state it in the first two sentences.\n- Each destination gets an <h2> framed around how it delivers that theme, with specific named places and a practical tip.\n- End with an <h2> that helps the reader choose between them (\"pick X if..., pick Y if...\"), including safety and approximate costs for each.",
+      "Passive Income Investing": "Order: Market News → Investing Concept → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a heading written fresh for this post (not the generic part names).",
+      "Philosophy for Modern Life": "Layout: thinker first. Briefly who the thinker was and the one idea that matters here, then apply it to a concrete modern problem, then one small practice the reader can try this week. Use <h2> sections.",
+      "Travel & Hidden Gems": "Layout: three equal destinations.\n- One short connecting idea, then each of the 3 destinations under its own <h2> (destination name in the heading).\n- For each: what makes it special, one or two specific named neighborhoods or landmarks, how to get there, one practical tip, plus a short practical block covering safety level for travelers and approximate cost level (a meal and a night's stay as ranges). Title that block differently for each destination, or fold it into the paragraph.",
       "World News Simplified": "Layout: headline list first.\n1. Start directly with an <ol> of the 3-5 stories, one short line each. No sentence before the list.\n2. Each story gets its own <h2> in the same order: what happened, why it matters, and, where genuinely relevant, how it could touch an ordinary reader's life (prices, travel, jobs, savings).\n3. A short closing <h2> section (2-4 plain sentences) naming the one thread that connects today's stories and a concrete thing to watch next.",
       "Wellness and Self-Care": "Layout: reader questions. Organize the post as 4-6 <h2> headings, each a real question people search about this topic, each answered directly in its first sentence and then explained."
     },
     "last_posted_at": {
-      "Passive Income Investing": "2026-12-04T19:47:23",
-      "Philosophy for Modern Life": "2026-12-04T19:46:51",
-      "Travel & Hidden Gems": "2026-12-05T19:10:51",
+      "Passive Income Investing": "2026-12-06T19:09:14",
+      "Philosophy for Modern Life": "2026-12-06T19:08:59",
+      "Travel & Hidden Gems": "2026-12-06T19:09:35",
       "World News Simplified": "2026-12-05T19:11:05",
       "Wellness and Self-Care": "2026-12-05T19:11:22"
     }
