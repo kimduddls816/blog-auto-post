@@ -52,7 +52,6 @@
     "Navigating AI Doubts and Fed Decisions for Steady Income"
   ],
   "World News Simplified": [
-    "From Nairobi's Markets to Kyiv's Freezing Homes, The Global Cost of Living Squeeze",
     "Russia Strikes Ukraine After European Officials Depart, As Sweden Faces a Hairline Vote",
     "Donald Trump Calls AI Safety a 'Hoax' as Russian Flares Light Up the Baltic",
     "AI's Massive Data Centers Spark Global Pushback Over Energy and Water",
@@ -101,10 +100,10 @@
     "Rogue Plumbers Turn £250 Jobs into £9,000 Bills",
     "How 70 Percent Asbestos Roofs and $144B Fortunes Shape Our World",
     "NSA Warns OpenAI and Google Findings Threaten Global Encryption",
-    "Jensen Huang's 260 Memory Lapses And 5 Other Global Headlines"
+    "Jensen Huang's 260 Memory Lapses And 5 Other Global Headlines",
+    "Why Nvidia Shares Plunged After Jensen Huang's Congressional Hearing"
   ],
   "Wellness and Self-Care": [
-    "The US Supplement Surge: 80% of Americans Take Them, But Only a Handful Deliver Widespread Gains",
     "The Humble Sardine: How One Can Delivers 100% Daily B12 and Unexpected Longevity Benefits",
     "Acetyl Hexapeptide-8: The Topical Peptide That Offers a Gentle 'Botox-Like' Skin Smoothing Effect",
     "The 4-Week Method to Slash Blood Pressure with Specific Movement",
@@ -153,7 +152,8 @@
     "Strengthen Your Glutes: A 7-Day Frog Pump Bodyweight Experiment",
     "Why 147,000 Adults on Ozempic and Wegovy Need to Watch Their Bones",
     "What Elective Full-Body MRI Scans Actually Reveal in Healthy Adults",
-    "Why Caroline and Others Keep Wegovy Use a Secret From Partners"
+    "Why Caroline and Others Keep Wegovy Use a Secret From Partners",
+    "Why 147,000 Patient Records Linked GLP-1s to Bone Health Risks"
   ],
   "Travel & Hidden Gems": [
     "Biking Island Bridges and Sipping Gesha Beneath Volcanoes: Three Understated Global Escapes",
@@ -208,7 +208,6 @@
     "Loreto, Da Lat, and Muskoka: Three Escapes Worth Planning Around"
   ],
   "Philosophy for Modern Life": [
-    "The 78% Rule: Simone de Beauvoir on Writing Your Own Life Script, Not Society's",
     "Laozi and the Unforced Door: Why Your Next Big Task Needs Less Pushing, More Flow",
     "William James and the First Slip: Why Your Brain Makes New Habits Hard to Keep",
     "Zhuangzi's Twisted Tree: Finding Strength in Not Fitting In",
@@ -257,7 +256,8 @@
     "Laozi's Wu Wei: Less Effort, More Flow When Work Stress Builds",
     "How Ibn Khaldun Explains Why Your Career Path Keeps Shifting",
     "How Gottfried Leibniz Shapes Your Choices in the Courtroom of Life",
-    "Gottfried Leibniz and the Cost of Your Office Group Chat"
+    "Gottfried Leibniz and the Cost of Your Office Group Chat",
+    "How Gottfried Leibniz Taught Me to Stop Fearing Office Politics"
   ],
   "_meta": {
     "investing_progress": 112,
@@ -350,20 +350,20 @@
         "Navigating AI Doubts and Fed Decisions for Steady Income Stock markets face two notable hurdles right now. Fresh AI doubts and the Federal Reserve's upcoming decisions on interest rates are creating widespread market jit"
       ],
       "World News Simplified": [
-        "Many recent global headlines might seem disparate, but they often reveal underlying tensions and evolving norms across legal, social, and security spheres. From major tech companies facing justice to the quiet human cost",
         "Millions of drivers in the UK who took out car finance agreements between April 2007 and November 2024 might be entitled to compensation. The Financial Conduct Authority (FCA), the UK's financial regulator, has been inve",
         "Across the globe, recent headlines reveal a shifting landscape where innovation meets legal challenges, consumer protection battles new forms of fraud, and international agreements navigate complex financial implications",
         "Ukraine faces an airborne cancer threat as military strikes damage asbestos roofs. Israel and Hezbollah face UN war crime findings over targeted attacks and displacement. Warren Buffett leaves behind a massive fortune af",
         "Tech Giants Urge Encryption Upgrades After NSA Warning Engineers at major technology firms recently uncovered unexpected technical flaws that could undermine the mathematical locks protecting global digital infrastructur",
-        "Nvidia boss Jensen Huang faces scrutiny after more than two hundred memory lapses during a closed-door congressional hearing. Former White House adviser John Bolton receives a six-month prison sentence for mishandling cl"
+        "Nvidia boss Jensen Huang faces scrutiny after more than two hundred memory lapses during a closed-door congressional hearing. Former White House adviser John Bolton receives a six-month prison sentence for mishandling cl",
+        "Why Did Nvidia Shares Fall Following Chief Executive Jensen Huang's Testimony? Why are investors suddenly abandoning the world's most valuable chipmaker after years of record-breaking growth? Nvidia shares fell Monday by"
       ],
       "Wellness and Self-Care": [
-        "Sarah loved her weekends. After a demanding week at work, her absolute favorite thing was to sleep in, often until noon. She'd crawl out of bed feeling sluggish, telling herself she just hadn't gotten enough sleep during",
         "Imagine you have started a new medication, one that promises significant changes for your health, perhaps managing type 2 diabetes or aiding in weight loss. You are beginning to feel the benefits, noticing positive shift",
         "Do you want to build stronger glutes using just your bodyweight? The frog pump exercise offers an effective way to target these crucial muscles without needing any gym equipment. Why Your Glutes Matter Your gluteal muscl",
         "What the 2026 Bone Health Study Actually Found The blue digital scale in the bathroom glowed, displaying a number that finally felt right after months of anticipation. For millions of people managing chronic health condi",
         "A patient lies motionless on a padded motorized bed, slowly sliding backward into the illuminated cylinder of an elective MRI scanner while soft foam earplugs muffle the rhythmic clanking of the magnets. Minutes later, t",
-        "Why do some people keep taking Wegovy a secret from their partners? Many individuals hide their use of GLP-1 medications like Wegovy from spouses to avoid a series of lectures and protect their emotional privacy. Keeping"
+        "Why do some people keep taking Wegovy a secret from their partners? Many individuals hide their use of GLP-1 medications like Wegovy from spouses to avoid a series of lectures and protect their emotional privacy. Keeping",
+        "Understanding the Connection Between GLP-1 Medications and Bone Density When it comes to treating obesity, type 2 diabetes, and other chronic health conditions, GLP-1 agonist drugs like Ozempic, Zepbound, and Wegovy have"
       ],
       "Travel & Hidden Gems": [
         "Travel, at its best, isn't about ticking off landmarks from a list or lounging in generic resorts; it's about finding the pulse of a place, discovering its unique character through specific, often unexpected, encounters.",
@@ -374,41 +374,41 @@
         "Standard beach resorts trade in predictable cocktails and sprawling concrete complexes, whereas towns like Loreto on the Sea of Cortez preserve a slower rhythm shaped by centuries of maritime history. Trading a crowded i"
       ],
       "Philosophy for Modern Life": [
-        "Many of us believe that justice is primarily about following the law. We trust that if rules are clear and consistently applied, fairness will prevail. Yet, how often do we encounter situations where something is perfect",
         "When faced with a difficult decision, especially one where the official rules feel inadequate or even wrong, many of us wrestle with what to do. Perhaps a company policy seems to prioritize profit over people, or an unwr",
         "Do you feel constantly pressured to do more, push harder, and be perpetually busy? Many of us wrestle with an exhausting cycle of deadlines, social commitments, and the relentless hum of digital notifications. This const",
         "When you look back at your professional life, you might notice that your career has rarely followed a straight line. Many of us jump between different industries, unexpected job losses, or sudden pivots brought on by eco",
         "Many people assume that sorting out a major workplace dispute simply means following the employee handbook word for word. Yet, legal codes and company rulebooks often miss the messy reality of human relationships. Gottfr",
-        "The Mind of a Universal Genius Gottfried Leibniz spent his days writing about calculus, metaphysics, and jurisprudence in the seventeenth and eighteenth centuries. Before he was famous for inventing binary systems and co"
+        "The Mind of a Universal Genius Gottfried Leibniz spent his days writing about calculus, metaphysics, and jurisprudence in the seventeenth and eighteenth centuries. Before he was famous for inventing binary systems and co",
+        "How do you navigate a toxic office politics situation when every choice feels like choosing the lesser of two evils? When your manager plays favorites and company guidelines offer no real protection, you are left strande"
       ]
     },
     "last_opening_style": {
       "Passive Income Investing": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead.",
-      "World News Simplified": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
-      "Wellness and Self-Care": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences.",
+      "World News Simplified": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences.",
+      "Wellness and Self-Care": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
       "Travel & Hidden Gems": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
-      "Philosophy for Modern Life": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing."
+      "Philosophy for Modern Life": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences."
     },
     "last_sentence_rhythm": {
       "Passive Income Investing": "Deliberately alternate between very short sentences and longer explanatory ones.",
-      "World News Simplified": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
-      "Wellness and Self-Care": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
+      "World News Simplified": "Deliberately alternate between very short sentences and longer explanatory ones.",
+      "Wellness and Self-Care": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
       "Travel & Hidden Gems": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
-      "Philosophy for Modern Life": "Favor short, punchy sentences throughout. Break ideas into small pieces."
+      "Philosophy for Modern Life": "Deliberately alternate between very short sentences and longer explanatory ones."
     },
     "last_structure": {
       "Passive Income Investing": "Order: Market News → Investing Concept → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a heading written fresh for this post (not the generic part names).",
-      "Philosophy for Modern Life": "Layout: thinker first. Briefly who the thinker was and the one idea that matters here, then apply it to a concrete modern problem, then one small practice the reader can try this week. Use <h2> sections.",
+      "Philosophy for Modern Life": "Layout: problem first. Open with a specific, relatable modern situation, then bring in the thinker as an unexpected answer to it, then show where the idea is limited or where critics push back. Use <h2> sections.",
       "Travel & Hidden Gems": "Layout: three equal destinations.\n- One short connecting idea, then each of the 3 destinations under its own <h2> (destination name in the heading).\n- For each: what makes it special, one or two specific named neighborhoods or landmarks, how to get there, one practical tip, plus a short practical block covering safety level for travelers and approximate cost level (a meal and a night's stay as ranges). Title that block differently for each destination, or fold it into the paragraph.",
-      "World News Simplified": "Layout: headline list first.\n1. Start directly with an <ol> of the 3-5 stories, one short line each. No sentence before the list.\n2. Each story gets its own <h2> in the same order: what happened, why it matters, and, where genuinely relevant, how it could touch an ordinary reader's life (prices, travel, jobs, savings).\n3. A short closing <h2> section (2-4 plain sentences) naming the one thread that connects today's stories and a concrete thing to watch next.",
-      "Wellness and Self-Care": "Layout: reader questions. Organize the post as 4-6 <h2> headings, each a real question people search about this topic, each answered directly in its first sentence and then explained."
+      "World News Simplified": "Layout: one lead story, then briefs.\n1. Open straight into the single most important story and give it roughly half the post under its own <h2>, with real context and background.\n2. Then an <h2> for shorter briefs: 2-4 other stories, each as its own <h3> with 1 short paragraph.\n3. End with one short paragraph (no heading) on what to watch in the coming days. No numbered headline list in this layout.",
+      "Wellness and Self-Care": "Layout: a small practical experiment. Frame the post around trying one specific BEHAVIOR change for 7 days (a sleep, movement, eating-pattern, focus, or stress habit): why it might help, exactly how to do it, what to notice, and when to stop or ask a professional. Use <h2> sections and one <ol> for the steps. If the topic is a supplement, medication, or medical treatment, do NOT use the self-experiment framing; instead explain what it is, what the evidence says, who should be cautious, and what to ask a doctor."
     },
     "last_posted_at": {
       "Passive Income Investing": "2026-12-06T19:09:14",
-      "Philosophy for Modern Life": "2026-12-06T19:08:59",
+      "Philosophy for Modern Life": "2026-12-08T00:26:43",
       "Travel & Hidden Gems": "2026-12-06T19:09:35",
-      "World News Simplified": "2026-12-05T19:11:05",
-      "Wellness and Self-Care": "2026-12-05T19:11:22"
+      "World News Simplified": "2026-12-08T00:26:03",
+      "Wellness and Self-Care": "2026-12-08T00:26:20"
     }
   }
 }
