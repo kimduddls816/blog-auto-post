@@ -52,7 +52,6 @@
     "How Long Term Investing Builds Real Wealth Without Stress"
   ],
   "World News Simplified": [
-    "AI's Massive Data Centers Spark Global Pushback Over Energy and Water",
     "Microsoft's 'Silicon Species' Warning Lands as US Rates End a Three-Year Pause",
     "Japan's Historic Rate Hike and Europe's Hidden War: What They Mean for Your Wallet",
     "Google's Gemini AI Hacks Three Companies in Landmark Security Test",
@@ -101,10 +100,10 @@
     "Jensen Huang's 260 Memory Lapses And 5 Other Global Headlines",
     "Why Nvidia Shares Plunged After Jensen Huang's Congressional Hearing",
     "Microsoft Warns of 2027 AI Risks and Other Global News",
-    "How Did a $35m Jet and 1.7 Million Stolen Passports Make Global News?"
+    "How Did a $35m Jet and 1.7 Million Stolen Passports Make Global News?",
+    "Ryanair Data Breach Exposes 500k Passengers As Global Events Shift"
   ],
   "Wellness and Self-Care": [
-    "The 4-Week Method to Slash Blood Pressure with Specific Movement",
     "The Simple 2-Day-a-Week Habit That Fights Age-Related Muscle Loss and Boosts Longevity",
     "Why Your US Doctor Might Not Offer the Hormone-Free IUD You Want, and What to Ask",
     "Why U.S. Women Face Unexpected Roadblocks to a Hormone-Free IUD Choice",
@@ -153,7 +152,8 @@
     "Why Caroline and Others Keep Wegovy Use a Secret From Partners",
     "Why 147,000 Patient Records Linked GLP-1s to Bone Health Risks",
     "Why Caroline Kept Her Wegovy Prescriptions a Secret From Home",
-    "Why Lifting Weights Might Make You More Flexible Than Stretching"
+    "Why Lifting Weights Might Make You More Flexible Than Stretching",
+    "Navigating Wegovy Secrecy and Relationship Trust"
   ],
   "Travel & Hidden Gems": [
     "Walk Lyon's Secret Passages, Swing Across Willemstad's Harbor, and Discover Japan's Floating Art Galleries",
@@ -208,7 +208,6 @@
     "Why San Miguel, Miami, and London Shape the Best 2026 Trips"
   ],
   "Philosophy for Modern Life": [
-    "Zhuangzi's Twisted Tree: Finding Strength in Not Fitting In",
     "Your Closet of 50 Shirts: Søren Kierkegaard on the Freedom That Paralyzes",
     "Wang Yangming's Radical Clarity: Why Your First Impulse is Your Best Guide to Action",
     "Judith Butler and the Art of Performing Your Authentic Self",
@@ -257,7 +256,8 @@
     "Gottfried Leibniz and the Cost of Your Office Group Chat",
     "How Gottfried Leibniz Taught Me to Stop Fearing Office Politics",
     "How Gottfried Leibniz Solves 3 Everyday Career Dilemmas",
-    "How Corey Mohler Uses Socratic Comics to Rethink Modern Logic"
+    "How Corey Mohler Uses Socratic Comics to Rethink Modern Logic",
+    "How Corey Mohler and Socratic Comics Untangle Modern Arguments"
   ],
   "_meta": {
     "investing_progress": 115,
@@ -350,20 +350,20 @@
         "Understanding Dividend Irrelevance and Total Return Leaning over a polished wooden kitchen table on a chilly December evening, you sip a cup of hot chamomile tea while reviewing your portfolio statement under the soft gl"
       ],
       "World News Simplified": [
-        "Ukraine faces an airborne cancer threat as military strikes damage asbestos roofs. Israel and Hezbollah face UN war crime findings over targeted attacks and displacement. Warren Buffett leaves behind a massive fortune af",
         "Tech Giants Urge Encryption Upgrades After NSA Warning Engineers at major technology firms recently uncovered unexpected technical flaws that could undermine the mathematical locks protecting global digital infrastructur",
         "Nvidia boss Jensen Huang faces scrutiny after more than two hundred memory lapses during a closed-door congressional hearing. Former White House adviser John Bolton receives a six-month prison sentence for mishandling cl",
         "Why Did Nvidia Shares Fall Following Chief Executive Jensen Huang's Testimony? Why are investors suddenly abandoning the world's most valuable chipmaker after years of record-breaking growth? Nvidia shares fell Monday by",
         "Microsoft warns unchecked artificial intelligence could threaten municipal water supplies as early as 2027. Saxony-Anhalt elects an Alternative for Germany leader, marking a historic far right regional victory. North Kor",
-        "Global events often feel disconnected, ranging from sudden corporate controversies to massive digital breaches that threaten daily life. Today we look at how a luxury purchase by a British supermarket boss, a massive air"
+        "Global events often feel disconnected, ranging from sudden corporate controversies to massive digital breaches that threaten daily life. Today we look at how a luxury purchase by a British supermarket boss, a massive air",
+        "Ryanair and Jet2 suffer cyber security incidents affecting hundreds of thousands of customer records through third party vendor Apexx. Belgium Prime Minister Bart De Wever resigns following months of deadlocked budget ne"
       ],
       "Wellness and Self-Care": [
-        "What the 2026 Bone Health Study Actually Found The blue digital scale in the bathroom glowed, displaying a number that finally felt right after months of anticipation. For millions of people managing chronic health condi",
         "A patient lies motionless on a padded motorized bed, slowly sliding backward into the illuminated cylinder of an elective MRI scanner while soft foam earplugs muffle the rhythmic clanking of the magnets. Minutes later, t",
         "Why do some people keep taking Wegovy a secret from their partners? Many individuals hide their use of GLP-1 medications like Wegovy from spouses to avoid a series of lectures and protect their emotional privacy. Keeping",
         "Understanding the Connection Between GLP-1 Medications and Bone Density When it comes to treating obesity, type 2 diabetes, and other chronic health conditions, GLP-1 agonist drugs like Ozempic, Zepbound, and Wegovy have",
         "A fresh produce aisle stocked with crisp bell peppers at five dollars each looks very different from a kitchen cupboard lined with canned beans priced at ninety-nine cents. When the cost of groceries climbs to staggering",
-        "A fitness enthusiast sits on the edge of a rubber gym bench, methodically strapping a heavy leather belt around their waist before stepping up to a loaded barbell. For years, the prevailing fitness dogma suggested that l"
+        "A fitness enthusiast sits on the edge of a rubber gym bench, methodically strapping a heavy leather belt around their waist before stepping up to a loaded barbell. For years, the prevailing fitness dogma suggested that l",
+        "Understanding the Hidden Use of Wegovy A quiet medical decision made in private can suddenly cast a long shadow over a shared household. For patients taking prescription weight loss drugs like Wegovy, the choice to keep "
       ],
       "Travel & Hidden Gems": [
         "Antananarivo and Andasibe, Madagascar Nearly half of the world is home to unique fauna, but Madagascar stands completely alone in its evolutionary history. Every single species of wild lemur on the planet lives on this m",
@@ -374,41 +374,41 @@
         "Planning a memorable trip in 2026 often comes down to choosing destinations where world-class design meets rich local culture, creating an effortless blend of adventure and relaxation. Whether you are navigating the UNES"
       ],
       "Philosophy for Modern Life": [
-        "When you look back at your professional life, you might notice that your career has rarely followed a straight line. Many of us jump between different industries, unexpected job losses, or sudden pivots brought on by eco",
         "Many people assume that sorting out a major workplace dispute simply means following the employee handbook word for word. Yet, legal codes and company rulebooks often miss the messy reality of human relationships. Gottfr",
         "The Mind of a Universal Genius Gottfried Leibniz spent his days writing about calculus, metaphysics, and jurisprudence in the seventeenth and eighteenth centuries. Before he was famous for inventing binary systems and co",
         "How do you navigate a toxic office politics situation when every choice feels like choosing the lesser of two evils? When your manager plays favorites and company guidelines offer no real protection, you are left strande",
         "Marcus sits at his kitchen table at eleven o'clock at night. His laptop screen glows in the dark room. He stares at a spreadsheet where he must log billable hours for a client project. He spent four hours on a task that ",
-        "What happens when ancient philosophy crashes into internet culture? When you encounter a complex moral dilemma online, how do you sort out the logic without losing your mind? You might turn to comic strips or digital art"
+        "What happens when ancient philosophy crashes into internet culture? When you encounter a complex moral dilemma online, how do you sort out the logic without losing your mind? You might turn to comic strips or digital art",
+        "You are scrolling through your phone on a Tuesday evening when you spot a fierce debate in the comment section. Two strangers are shouting past each other about ethics, technology, and what constitutes a good life. It lo"
       ]
     },
     "last_opening_style": {
       "Passive Income Investing": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
-      "World News Simplified": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences.",
-      "Wellness and Self-Care": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
+      "World News Simplified": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
+      "Wellness and Self-Care": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
       "Travel & Hidden Gems": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead.",
-      "Philosophy for Modern Life": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences."
+      "Philosophy for Modern Life": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead."
     },
     "last_sentence_rhythm": {
       "Passive Income Investing": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
-      "World News Simplified": "Deliberately alternate between very short sentences and longer explanatory ones.",
-      "Wellness and Self-Care": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
+      "World News Simplified": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
+      "Wellness and Self-Care": "Deliberately alternate between very short sentences and longer explanatory ones.",
       "Travel & Hidden Gems": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
-      "Philosophy for Modern Life": "Favor longer, flowing sentences that connect ideas together, while staying clear."
+      "Philosophy for Modern Life": "Deliberately alternate between very short sentences and longer explanatory ones."
     },
     "last_structure": {
       "Passive Income Investing": "Order: Investing Concept → New Asset Spotlight → Market News → ETF Picks, where the ETF picks explicitly follow from the market news just discussed. Each part under its own <h2> with a fresh heading. Present the 3 ETF picks as short paragraphs, not a bullet list.",
-      "Philosophy for Modern Life": "Layout: thinker first. Briefly who the thinker was and the one idea that matters here, then apply it to a concrete modern problem, then one small practice the reader can try this week. Use <h2> sections.",
+      "Philosophy for Modern Life": "Layout: one idea, three situations. Explain the thinker's core idea briefly, then apply it to three different concrete modern situations, each under its own <h2>.",
       "Travel & Hidden Gems": "Layout: theme-led comparison.\n- Pick one concrete theme that genuinely links the 3 destinations (e.g. a type of food, a slow-travel style, a season, a transport experience) and state it in the first two sentences.\n- Each destination gets an <h2> framed around how it delivers that theme, with specific named places and a practical tip.\n- End with an <h2> that helps the reader choose between them (\"pick X if..., pick Y if...\"), including safety and approximate costs for each.",
-      "World News Simplified": "Layout: theme-first.\n1. Open with 2-3 sentences stating the single theme that links today's 3-4 stories.\n2. Each story gets an <h2> written as the question a reader would actually ask about it (e.g. \"Why are rice prices jumping in Japan?\"), answered directly in the first sentence under it.\n3. Close with a <ul> of 2-3 concrete \"what this could mean next\" points. No separate closing heading needed.",
-      "Wellness and Self-Care": "Layout: belief vs evidence. Open with what most people assume about this topic, then use <h2> sections to walk through what the evidence actually suggests and what a sensible person could do differently."
+      "World News Simplified": "Layout: headline list first.\n1. Start directly with an <ol> of the 3-5 stories, one short line each. No sentence before the list.\n2. Each story gets its own <h2> in the same order: what happened, why it matters, and, where genuinely relevant, how it could touch an ordinary reader's life (prices, travel, jobs, savings).\n3. A short closing <h2> section (2-4 plain sentences) naming the one thread that connects today's stories and a concrete thing to watch next.",
+      "Wellness and Self-Care": "Layout: a small practical experiment. Frame the post around trying one specific BEHAVIOR change for 7 days (a sleep, movement, eating-pattern, focus, or stress habit): why it might help, exactly how to do it, what to notice, and when to stop or ask a professional. Use <h2> sections and one <ol> for the steps. If the topic is a supplement, medication, or medical treatment, do NOT use the self-experiment framing; instead explain what it is, what the evidence says, who should be cautious, and what to ask a doctor."
     },
     "last_posted_at": {
       "Passive Income Investing": "2026-12-12T04:04:13",
-      "Philosophy for Modern Life": "2026-12-12T04:03:59",
+      "Philosophy for Modern Life": "2026-12-13T02:41:23",
       "Travel & Hidden Gems": "2026-12-12T04:05:20",
-      "World News Simplified": "2026-12-11T04:17:33",
-      "Wellness and Self-Care": "2026-12-11T04:17:55"
+      "World News Simplified": "2026-12-13T02:40:50",
+      "Wellness and Self-Care": "2026-12-13T02:41:06"
     }
   }
 }
