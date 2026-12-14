@@ -1,6 +1,5 @@
 {
   "Passive Income Investing": [
-    "Beyond Growth: Protecting Your Passive Income with Hedging and Strategic Assets",
     "Navigating Market Swings: Demystifying Short Selling, Exploring Preferred Stocks, and Smart ETF Choices",
     "Building Resilient Income: Exploring Options Basics, Enhancing Diversification, and Navigating Today's Market Landscape",
     "Building Passive Income: Navigating AI's Rise, Embracing Tax-Free Growth, and Smart ETF Choices",
@@ -49,10 +48,10 @@
     "Navigating AI Doubts and Fed Decisions for Steady Income",
     "Navigating Market Whiplash with Long-Term Dividend Strategies",
     "Steady Long-Term Passive Income Strategies for New Investors",
-    "How Long Term Investing Builds Real Wealth Without Stress"
+    "How Long Term Investing Builds Real Wealth Without Stress",
+    "Smart Dividend Investing Strategies for Steady Portfolio Growth"
   ],
   "World News Simplified": [
-    "Microsoft's 'Silicon Species' Warning Lands as US Rates End a Three-Year Pause",
     "Japan's Historic Rate Hike and Europe's Hidden War: What They Mean for Your Wallet",
     "Google's Gemini AI Hacks Three Companies in Landmark Security Test",
     "Chiltern Railways Renationalized After 30 Years, as JP Morgan Admits 'Simply Don't Know' Oil Prices",
@@ -101,7 +100,8 @@
     "Why Nvidia Shares Plunged After Jensen Huang's Congressional Hearing",
     "Microsoft Warns of 2027 AI Risks and Other Global News",
     "How Did a $35m Jet and 1.7 Million Stolen Passports Make Global News?",
-    "Ryanair Data Breach Exposes 500k Passengers As Global Events Shift"
+    "Ryanair Data Breach Exposes 500k Passengers As Global Events Shift",
+    "Why a Serbian Explosives Blast Killed 13 Amid Rising Global Risks"
   ],
   "Wellness and Self-Care": [
     "The Simple 2-Day-a-Week Habit That Fights Age-Related Muscle Loss and Boosts Longevity",
@@ -156,7 +156,6 @@
     "Navigating Wegovy Secrecy and Relationship Trust"
   ],
   "Travel & Hidden Gems": [
-    "Walk Lyon's Secret Passages, Swing Across Willemstad's Harbor, and Discover Japan's Floating Art Galleries",
     "Beyond the Obvious: Where Mexican Rainbow Alleys Meet Portuguese Azulejos and Seoul's Hanok Cafes",
     "Wander Saugatuck's Dune Paths, Explore Plovdiv's Roman Stages, and Capture Hoi An's Lantern Glow",
     "Sip Ipoh's Iconic White Coffee, Then Discover Gdańsk's Amber Boutiques and Oaxaca's Mezcal",
@@ -205,7 +204,8 @@
     "Loreto, Da Lat, and Muskoka: Three Escapes Worth Planning Around",
     "Tunis Medina Courtyards and Key West Bungalows: Three Distinct Getaways",
     "Patan, Barcelona, and Houston: Three Trips Built Around Food and Culture",
-    "Why San Miguel, Miami, and London Shape the Best 2026 Trips"
+    "Why San Miguel, Miami, and London Shape the Best 2026 Trips",
+    "Mandarin Oriental Landmark, São Paulo Dining, and Kyoto Gardens"
   ],
   "Philosophy for Modern Life": [
     "Your Closet of 50 Shirts: Søren Kierkegaard on the Freedom That Paralyzes",
@@ -260,11 +260,8 @@
     "How Corey Mohler and Socratic Comics Untangle Modern Arguments"
   ],
   "_meta": {
-    "investing_progress": 115,
+    "investing_progress": 116,
     "recent_tickers": [
-      "XLV",
-      "IWM",
-      "TIP",
       "NOBL",
       "VYM",
       "HDV",
@@ -276,12 +273,12 @@
       "VXUS",
       "VTI",
       "SCHD",
-      "VNQ"
+      "VNQ",
+      "VIG",
+      "SCHD",
+      "SDY"
     ],
     "recent_destinations": [
-      "Wiltshire, England",
-      "White Mountains, New Hampshire, USA",
-      "Dalmatian Coast, Croatia",
       "Kerlingarfjöll, Iceland",
       "Yorkshire, United Kingdom",
       "Charleston, United States",
@@ -338,24 +335,27 @@
       "Houston, USA",
       "San Miguel de Allende, Mexico",
       "Miami, Florida, United States",
-      "London, United Kingdom"
+      "London, United Kingdom",
+      "Central, Hong Kong",
+      "São Paulo, Brazil",
+      "Kyoto, Japan"
     ],
     "recent_openings": {
       "Passive Income Investing": [
-        "Understanding Dividend Irrelevance Theory Many people assume that receiving a cash dividend puts extra money straight into your pocket without any trade-offs. In reality, Dividend Irrelevance Theory suggests that a compa",
         "Decoding Dividend Irrelevance Theory in Volatile Markets Sitting at a wooden kitchen table under the warm glow of a brass desk lamp, you review your brokerage account statement while the quiet of early evening settles in",
         "Navigating AI Doubts and Fed Decisions for Steady Income Stock markets face two notable hurdles right now. Fresh AI doubts and the Federal Reserve's upcoming decisions on interest rates are creating widespread market jit",
         "Demystifying Dividend Irrelevance Theory When Markets Wobble Many people assume that receiving a cash dividend puts extra money straight into your pocket without any trade-offs, much like finding a twenty-dollar bill on ",
         "Recent Tech Earnings Shakes And Chip Sector Shifts Buying a basket of broad market funds feels entirely different than picking a single booming technology stock. While Broadcom reported massive growth with a two hundred ",
-        "Understanding Dividend Irrelevance and Total Return Leaning over a polished wooden kitchen table on a chilly December evening, you sip a cup of hot chamomile tea while reviewing your portfolio statement under the soft gl"
+        "Understanding Dividend Irrelevance and Total Return Leaning over a polished wooden kitchen table on a chilly December evening, you sip a cup of hot chamomile tea while reviewing your portfolio statement under the soft gl",
+        "Demystifying Total Return and Cash Payouts Many people assume that receiving a cash dividend puts extra money straight into your pocket without any trade-offs. In reality, that cash payout comes directly from corporate c"
       ],
       "World News Simplified": [
-        "Tech Giants Urge Encryption Upgrades After NSA Warning Engineers at major technology firms recently uncovered unexpected technical flaws that could undermine the mathematical locks protecting global digital infrastructur",
         "Nvidia boss Jensen Huang faces scrutiny after more than two hundred memory lapses during a closed-door congressional hearing. Former White House adviser John Bolton receives a six-month prison sentence for mishandling cl",
         "Why Did Nvidia Shares Fall Following Chief Executive Jensen Huang's Testimony? Why are investors suddenly abandoning the world's most valuable chipmaker after years of record-breaking growth? Nvidia shares fell Monday by",
         "Microsoft warns unchecked artificial intelligence could threaten municipal water supplies as early as 2027. Saxony-Anhalt elects an Alternative for Germany leader, marking a historic far right regional victory. North Kor",
         "Global events often feel disconnected, ranging from sudden corporate controversies to massive digital breaches that threaten daily life. Today we look at how a luxury purchase by a British supermarket boss, a massive air",
-        "Ryanair and Jet2 suffer cyber security incidents affecting hundreds of thousands of customer records through third party vendor Apexx. Belgium Prime Minister Bart De Wever resigns following months of deadlocked budget ne"
+        "Ryanair and Jet2 suffer cyber security incidents affecting hundreds of thousands of customer records through third party vendor Apexx. Belgium Prime Minister Bart De Wever resigns following months of deadlocked budget ne",
+        "Global events often connect through unexpected threads of political tension, shifting corporate practices, and sudden infrastructure crises that impact everyday safety. From a deadly explosion at a facility in the Balkan"
       ],
       "Wellness and Self-Care": [
         "A patient lies motionless on a padded motorized bed, slowly sliding backward into the illuminated cylinder of an elective MRI scanner while soft foam earplugs muffle the rhythmic clanking of the magnets. Minutes later, t",
@@ -366,12 +366,12 @@
         "Understanding the Hidden Use of Wegovy A quiet medical decision made in private can suddenly cast a long shadow over a shared household. For patients taking prescription weight loss drugs like Wegovy, the choice to keep "
       ],
       "Travel & Hidden Gems": [
-        "Antananarivo and Andasibe, Madagascar Nearly half of the world is home to unique fauna, but Madagascar stands completely alone in its evolutionary history. Every single species of wild lemur on the planet lives on this m",
         "Most travelers assume a proper winter getaway requires booking an expensive international flight to a crowded European ski chalet. That assumption ignores the incredible seasonal retreats tucked away in North America and",
         "Standard beach resorts trade in predictable cocktails and sprawling concrete complexes, whereas towns like Loreto on the Sea of Cortez preserve a slower rhythm shaped by centuries of maritime history. Trading a crowded i",
         "How do you plan a trip that trades generic resorts for authentic local textures across diverse destinations? You look for spots where history, architecture, and daily life collide in unexpected ways. Travelers often sett",
         "Travel planning often begins with broad strokes, but the most memorable journeys are anchored by specific cultural textures that reward curiosity. Whether you are navigating ancient Newari brick lanes, walking beneath mi",
-        "Planning a memorable trip in 2026 often comes down to choosing destinations where world-class design meets rich local culture, creating an effortless blend of adventure and relaxation. Whether you are navigating the UNES"
+        "Planning a memorable trip in 2026 often comes down to choosing destinations where world-class design meets rich local culture, creating an effortless blend of adventure and relaxation. Whether you are navigating the UNES",
+        "Planning an extraordinary trip often means choosing between rushing through a packed checklist or slowing down to savor a single cultural texture. Standard tourist traps trade in overpriced coffee and identical souvenir "
       ],
       "Philosophy for Modern Life": [
         "Many people assume that sorting out a major workplace dispute simply means following the employee handbook word for word. Yet, legal codes and company rulebooks often miss the messy reality of human relationships. Gottfr",
@@ -383,31 +383,31 @@
       ]
     },
     "last_opening_style": {
-      "Passive Income Investing": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
-      "World News Simplified": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
+      "Passive Income Investing": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
+      "World News Simplified": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
       "Wellness and Self-Care": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
-      "Travel & Hidden Gems": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead.",
+      "Travel & Hidden Gems": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
       "Philosophy for Modern Life": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead."
     },
     "last_sentence_rhythm": {
-      "Passive Income Investing": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
-      "World News Simplified": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
+      "Passive Income Investing": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
+      "World News Simplified": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
       "Wellness and Self-Care": "Deliberately alternate between very short sentences and longer explanatory ones.",
-      "Travel & Hidden Gems": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
+      "Travel & Hidden Gems": "Deliberately alternate between very short sentences and longer explanatory ones.",
       "Philosophy for Modern Life": "Deliberately alternate between very short sentences and longer explanatory ones."
     },
     "last_structure": {
-      "Passive Income Investing": "Order: Investing Concept → New Asset Spotlight → Market News → ETF Picks, where the ETF picks explicitly follow from the market news just discussed. Each part under its own <h2> with a fresh heading. Present the 3 ETF picks as short paragraphs, not a bullet list.",
+      "Passive Income Investing": "Order: Investing Concept first (connect it to today's market in one line) → Market News → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a fresh heading.",
       "Philosophy for Modern Life": "Layout: one idea, three situations. Explain the thinker's core idea briefly, then apply it to three different concrete modern situations, each under its own <h2>.",
-      "Travel & Hidden Gems": "Layout: theme-led comparison.\n- Pick one concrete theme that genuinely links the 3 destinations (e.g. a type of food, a slow-travel style, a season, a transport experience) and state it in the first two sentences.\n- Each destination gets an <h2> framed around how it delivers that theme, with specific named places and a practical tip.\n- End with an <h2> that helps the reader choose between them (\"pick X if..., pick Y if...\"), including safety and approximate costs for each.",
-      "World News Simplified": "Layout: headline list first.\n1. Start directly with an <ol> of the 3-5 stories, one short line each. No sentence before the list.\n2. Each story gets its own <h2> in the same order: what happened, why it matters, and, where genuinely relevant, how it could touch an ordinary reader's life (prices, travel, jobs, savings).\n3. A short closing <h2> section (2-4 plain sentences) naming the one thread that connects today's stories and a concrete thing to watch next.",
+      "Travel & Hidden Gems": "Layout: three equal destinations.\n- One short connecting idea, then each of the 3 destinations under its own <h2> (destination name in the heading).\n- For each: what makes it special, one or two specific named neighborhoods or landmarks, how to get there, one practical tip, plus a short practical block covering safety level for travelers and approximate cost level (a meal and a night's stay as ranges). Title that block differently for each destination, or fold it into the paragraph.",
+      "World News Simplified": "Layout: theme-first.\n1. Open with 2-3 sentences stating the single theme that links today's 3-4 stories.\n2. Each story gets an <h2> written as the question a reader would actually ask about it (e.g. \"Why are rice prices jumping in Japan?\"), answered directly in the first sentence under it.\n3. Close with a <ul> of 2-3 concrete \"what this could mean next\" points. No separate closing heading needed.",
       "Wellness and Self-Care": "Layout: a small practical experiment. Frame the post around trying one specific BEHAVIOR change for 7 days (a sleep, movement, eating-pattern, focus, or stress habit): why it might help, exactly how to do it, what to notice, and when to stop or ask a professional. Use <h2> sections and one <ol> for the steps. If the topic is a supplement, medication, or medical treatment, do NOT use the self-experiment framing; instead explain what it is, what the evidence says, who should be cautious, and what to ask a doctor."
     },
     "last_posted_at": {
-      "Passive Income Investing": "2026-12-12T04:04:13",
+      "Passive Income Investing": "2026-12-14T02:24:24",
       "Philosophy for Modern Life": "2026-12-13T02:41:23",
-      "Travel & Hidden Gems": "2026-12-12T04:05:20",
-      "World News Simplified": "2026-12-13T02:40:50",
+      "Travel & Hidden Gems": "2026-12-14T02:24:44",
+      "World News Simplified": "2026-12-14T02:24:57",
       "Wellness and Self-Care": "2026-12-13T02:41:06"
     }
   }
