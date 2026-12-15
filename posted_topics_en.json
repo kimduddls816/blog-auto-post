@@ -1,6 +1,5 @@
 {
   "Passive Income Investing": [
-    "Navigating Market Swings: Demystifying Short Selling, Exploring Preferred Stocks, and Smart ETF Choices",
     "Building Resilient Income: Exploring Options Basics, Enhancing Diversification, and Navigating Today's Market Landscape",
     "Building Passive Income: Navigating AI's Rise, Embracing Tax-Free Growth, and Smart ETF Choices",
     "Beyond the Hype: Crafting a Rational Passive Income Plan in a Shifting Market",
@@ -49,7 +48,8 @@
     "Navigating Market Whiplash with Long-Term Dividend Strategies",
     "Steady Long-Term Passive Income Strategies for New Investors",
     "How Long Term Investing Builds Real Wealth Without Stress",
-    "Smart Dividend Investing Strategies for Steady Portfolio Growth"
+    "Smart Dividend Investing Strategies for Steady Portfolio Growth",
+    "Navigating Stock Market Drops With Steady Dividend Strategy"
   ],
   "World News Simplified": [
     "Japan's Historic Rate Hike and Europe's Hidden War: What They Mean for Your Wallet",
@@ -104,7 +104,6 @@
     "Why a Serbian Explosives Blast Killed 13 Amid Rising Global Risks"
   ],
   "Wellness and Self-Care": [
-    "The Simple 2-Day-a-Week Habit That Fights Age-Related Muscle Loss and Boosts Longevity",
     "Why Your US Doctor Might Not Offer the Hormone-Free IUD You Want, and What to Ask",
     "Why U.S. Women Face Unexpected Roadblocks to a Hormone-Free IUD Choice",
     "Beyond the Snack: Why Your Daily Handful of Nuts Is a Secret Weapon for Gut, Heart, and Longevity",
@@ -153,7 +152,8 @@
     "Why 147,000 Patient Records Linked GLP-1s to Bone Health Risks",
     "Why Caroline Kept Her Wegovy Prescriptions a Secret From Home",
     "Why Lifting Weights Might Make You More Flexible Than Stretching",
-    "Navigating Wegovy Secrecy and Relationship Trust"
+    "Navigating Wegovy Secrecy and Relationship Trust",
+    "Weight Lifting and Flexibility: How Strength Training Builds Mobility"
   ],
   "Travel & Hidden Gems": [
     "Beyond the Obvious: Where Mexican Rainbow Alleys Meet Portuguese Azulejos and Seoul's Hanok Cafes",
@@ -208,7 +208,6 @@
     "Mandarin Oriental Landmark, São Paulo Dining, and Kyoto Gardens"
   ],
   "Philosophy for Modern Life": [
-    "Your Closet of 50 Shirts: Søren Kierkegaard on the Freedom That Paralyzes",
     "Wang Yangming's Radical Clarity: Why Your First Impulse is Your Best Guide to Action",
     "Judith Butler and the Art of Performing Your Authentic Self",
     "The Daily Tug-of-War: How Baruch Spinoza Helps You Stop Being Pulled by Every External Demand",
@@ -257,14 +256,12 @@
     "How Gottfried Leibniz Taught Me to Stop Fearing Office Politics",
     "How Gottfried Leibniz Solves 3 Everyday Career Dilemmas",
     "How Corey Mohler Uses Socratic Comics to Rethink Modern Logic",
-    "How Corey Mohler and Socratic Comics Untangle Modern Arguments"
+    "How Corey Mohler and Socratic Comics Untangle Modern Arguments",
+    "How Corey Mohler's Socratic Comics Deconstruct Internet Debates"
   ],
   "_meta": {
-    "investing_progress": 116,
+    "investing_progress": 117,
     "recent_tickers": [
-      "NOBL",
-      "VYM",
-      "HDV",
       "VIG",
       "SCHD",
       "SDY",
@@ -276,7 +273,10 @@
       "VNQ",
       "VIG",
       "SCHD",
-      "SDY"
+      "SDY",
+      "IWY",
+      "QQQ",
+      "SPY"
     ],
     "recent_destinations": [
       "Kerlingarfjöll, Iceland",
@@ -342,12 +342,12 @@
     ],
     "recent_openings": {
       "Passive Income Investing": [
-        "Decoding Dividend Irrelevance Theory in Volatile Markets Sitting at a wooden kitchen table under the warm glow of a brass desk lamp, you review your brokerage account statement while the quiet of early evening settles in",
         "Navigating AI Doubts and Fed Decisions for Steady Income Stock markets face two notable hurdles right now. Fresh AI doubts and the Federal Reserve's upcoming decisions on interest rates are creating widespread market jit",
         "Demystifying Dividend Irrelevance Theory When Markets Wobble Many people assume that receiving a cash dividend puts extra money straight into your pocket without any trade-offs, much like finding a twenty-dollar bill on ",
         "Recent Tech Earnings Shakes And Chip Sector Shifts Buying a basket of broad market funds feels entirely different than picking a single booming technology stock. While Broadcom reported massive growth with a two hundred ",
         "Understanding Dividend Irrelevance and Total Return Leaning over a polished wooden kitchen table on a chilly December evening, you sip a cup of hot chamomile tea while reviewing your portfolio statement under the soft gl",
-        "Demystifying Total Return and Cash Payouts Many people assume that receiving a cash dividend puts extra money straight into your pocket without any trade-offs. In reality, that cash payout comes directly from corporate c"
+        "Demystifying Total Return and Cash Payouts Many people assume that receiving a cash dividend puts extra money straight into your pocket without any trade-offs. In reality, that cash payout comes directly from corporate c",
+        "Current Market Corrections And What They Mean For Long Term Investors Stock market selloffs are never comfortable to watch unfold on your screen. Major U.S. benchmarks like the S&P 500 and the Nasdaq Composite recently s"
       ],
       "World News Simplified": [
         "Nvidia boss Jensen Huang faces scrutiny after more than two hundred memory lapses during a closed-door congressional hearing. Former White House adviser John Bolton receives a six-month prison sentence for mishandling cl",
@@ -358,12 +358,12 @@
         "Global events often connect through unexpected threads of political tension, shifting corporate practices, and sudden infrastructure crises that impact everyday safety. From a deadly explosion at a facility in the Balkan"
       ],
       "Wellness and Self-Care": [
-        "A patient lies motionless on a padded motorized bed, slowly sliding backward into the illuminated cylinder of an elective MRI scanner while soft foam earplugs muffle the rhythmic clanking of the magnets. Minutes later, t",
         "Why do some people keep taking Wegovy a secret from their partners? Many individuals hide their use of GLP-1 medications like Wegovy from spouses to avoid a series of lectures and protect their emotional privacy. Keeping",
         "Understanding the Connection Between GLP-1 Medications and Bone Density When it comes to treating obesity, type 2 diabetes, and other chronic health conditions, GLP-1 agonist drugs like Ozempic, Zepbound, and Wegovy have",
         "A fresh produce aisle stocked with crisp bell peppers at five dollars each looks very different from a kitchen cupboard lined with canned beans priced at ninety-nine cents. When the cost of groceries climbs to staggering",
         "A fitness enthusiast sits on the edge of a rubber gym bench, methodically strapping a heavy leather belt around their waist before stepping up to a loaded barbell. For years, the prevailing fitness dogma suggested that l",
-        "Understanding the Hidden Use of Wegovy A quiet medical decision made in private can suddenly cast a long shadow over a shared household. For patients taking prescription weight loss drugs like Wegovy, the choice to keep "
+        "Understanding the Hidden Use of Wegovy A quiet medical decision made in private can suddenly cast a long shadow over a shared household. For patients taking prescription weight loss drugs like Wegovy, the choice to keep ",
+        "Most people assume that spending hours in a static stretch is the only reliable path to improving overall flexibility, while heavy weight lifting turns your joints stiff and rigid. In reality, modern exercise science dem"
       ],
       "Travel & Hidden Gems": [
         "Most travelers assume a proper winter getaway requires booking an expensive international flight to a crowded European ski chalet. That assumption ignores the incredible seasonal retreats tucked away in North America and",
@@ -374,41 +374,41 @@
         "Planning an extraordinary trip often means choosing between rushing through a packed checklist or slowing down to savor a single cultural texture. Standard tourist traps trade in overpriced coffee and identical souvenir "
       ],
       "Philosophy for Modern Life": [
-        "Many people assume that sorting out a major workplace dispute simply means following the employee handbook word for word. Yet, legal codes and company rulebooks often miss the messy reality of human relationships. Gottfr",
         "The Mind of a Universal Genius Gottfried Leibniz spent his days writing about calculus, metaphysics, and jurisprudence in the seventeenth and eighteenth centuries. Before he was famous for inventing binary systems and co",
         "How do you navigate a toxic office politics situation when every choice feels like choosing the lesser of two evils? When your manager plays favorites and company guidelines offer no real protection, you are left strande",
         "Marcus sits at his kitchen table at eleven o'clock at night. His laptop screen glows in the dark room. He stares at a spreadsheet where he must log billable hours for a client project. He spent four hours on a task that ",
         "What happens when ancient philosophy crashes into internet culture? When you encounter a complex moral dilemma online, how do you sort out the logic without losing your mind? You might turn to comic strips or digital art",
-        "You are scrolling through your phone on a Tuesday evening when you spot a fierce debate in the comment section. Two strangers are shouting past each other about ethics, technology, and what constitutes a good life. It lo"
+        "You are scrolling through your phone on a Tuesday evening when you spot a fierce debate in the comment section. Two strangers are shouting past each other about ethics, technology, and what constitutes a good life. It lo",
+        "The Anatomy of an Online Argument Scrolling through social media feels like reading a transcript of a courtroom trial where nobody knows the laws. You spot two strangers shouting past each other about ethics or technolog"
       ]
     },
     "last_opening_style": {
-      "Passive Income Investing": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
+      "Passive Income Investing": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
       "World News Simplified": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
-      "Wellness and Self-Care": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
+      "Wellness and Self-Care": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
       "Travel & Hidden Gems": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
-      "Philosophy for Modern Life": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead."
+      "Philosophy for Modern Life": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic."
     },
     "last_sentence_rhythm": {
-      "Passive Income Investing": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
+      "Passive Income Investing": "Deliberately alternate between very short sentences and longer explanatory ones.",
       "World News Simplified": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
-      "Wellness and Self-Care": "Deliberately alternate between very short sentences and longer explanatory ones.",
+      "Wellness and Self-Care": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
       "Travel & Hidden Gems": "Deliberately alternate between very short sentences and longer explanatory ones.",
-      "Philosophy for Modern Life": "Deliberately alternate between very short sentences and longer explanatory ones."
+      "Philosophy for Modern Life": "Favor short, punchy sentences throughout. Break ideas into small pieces."
     },
     "last_structure": {
-      "Passive Income Investing": "Order: Investing Concept first (connect it to today's market in one line) → Market News → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a fresh heading.",
-      "Philosophy for Modern Life": "Layout: one idea, three situations. Explain the thinker's core idea briefly, then apply it to three different concrete modern situations, each under its own <h2>.",
+      "Passive Income Investing": "Order: Market News → Investing Concept → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a heading written fresh for this post (not the generic part names).",
+      "Philosophy for Modern Life": "Layout: thinker first. Briefly who the thinker was and the one idea that matters here, then apply it to a concrete modern problem, then one small practice the reader can try this week. Use <h2> sections.",
       "Travel & Hidden Gems": "Layout: three equal destinations.\n- One short connecting idea, then each of the 3 destinations under its own <h2> (destination name in the heading).\n- For each: what makes it special, one or two specific named neighborhoods or landmarks, how to get there, one practical tip, plus a short practical block covering safety level for travelers and approximate cost level (a meal and a night's stay as ranges). Title that block differently for each destination, or fold it into the paragraph.",
       "World News Simplified": "Layout: theme-first.\n1. Open with 2-3 sentences stating the single theme that links today's 3-4 stories.\n2. Each story gets an <h2> written as the question a reader would actually ask about it (e.g. \"Why are rice prices jumping in Japan?\"), answered directly in the first sentence under it.\n3. Close with a <ul> of 2-3 concrete \"what this could mean next\" points. No separate closing heading needed.",
-      "Wellness and Self-Care": "Layout: a small practical experiment. Frame the post around trying one specific BEHAVIOR change for 7 days (a sleep, movement, eating-pattern, focus, or stress habit): why it might help, exactly how to do it, what to notice, and when to stop or ask a professional. Use <h2> sections and one <ol> for the steps. If the topic is a supplement, medication, or medical treatment, do NOT use the self-experiment framing; instead explain what it is, what the evidence says, who should be cautious, and what to ask a doctor."
+      "Wellness and Self-Care": "Layout: reader questions. Organize the post as 4-6 <h2> headings, each a real question people search about this topic, each answered directly in its first sentence and then explained."
     },
     "last_posted_at": {
-      "Passive Income Investing": "2026-12-14T02:24:24",
-      "Philosophy for Modern Life": "2026-12-13T02:41:23",
+      "Passive Income Investing": "2026-12-15T08:28:36",
+      "Philosophy for Modern Life": "2026-12-15T08:28:04",
       "Travel & Hidden Gems": "2026-12-14T02:24:44",
       "World News Simplified": "2026-12-14T02:24:57",
-      "Wellness and Self-Care": "2026-12-13T02:41:06"
+      "Wellness and Self-Care": "2026-12-15T08:27:48"
     }
   }
 }
