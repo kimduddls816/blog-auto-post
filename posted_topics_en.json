@@ -1,6 +1,5 @@
 {
   "Passive Income Investing": [
-    "Building Resilient Income: Exploring Options Basics, Enhancing Diversification, and Navigating Today's Market Landscape",
     "Building Passive Income: Navigating AI's Rise, Embracing Tax-Free Growth, and Smart ETF Choices",
     "Beyond the Hype: Crafting a Rational Passive Income Plan in a Shifting Market",
     "Investing with Impact: ESG, Aristocrats, and Emerging Opportunities",
@@ -49,7 +48,8 @@
     "Steady Long-Term Passive Income Strategies for New Investors",
     "How Long Term Investing Builds Real Wealth Without Stress",
     "Smart Dividend Investing Strategies for Steady Portfolio Growth",
-    "Navigating Stock Market Drops With Steady Dividend Strategy"
+    "Navigating Stock Market Drops With Steady Dividend Strategy",
+    "Navigating Economic Slowdowns With Long Term Income Strategies"
   ],
   "World News Simplified": [
     "Google's Gemini AI Hacks Three Companies in Landmark Security Test",
@@ -156,7 +156,6 @@
     "Why Caroline Kept Her Wegovy Prescriptions a Secret From Home"
   ],
   "Travel & Hidden Gems": [
-    "Wander Saugatuck's Dune Paths, Explore Plovdiv's Roman Stages, and Capture Hoi An's Lantern Glow",
     "Sip Ipoh's Iconic White Coffee, Then Discover Gdańsk's Amber Boutiques and Oaxaca's Mezcal",
     "The Surreal Art of Chiang Rai's Black House and Two Other Cities Redefining Visual Travel",
     "Halifax's Historic Homes, Mostar's Bridge, and Popayán's White City Charms",
@@ -205,10 +204,10 @@
     "Patan, Barcelona, and Houston: Three Trips Built Around Food and Culture",
     "Why San Miguel, Miami, and London Shape the Best 2026 Trips",
     "Mandarin Oriental Landmark, São Paulo Dining, and Kyoto Gardens",
-    "Staying at Tomales Bay, Hertfordshire, and Central Java"
+    "Staying at Tomales Bay, Hertfordshire, and Central Java",
+    "Cusco, Barcelona, and Hertfordshire: Three Trips Worth Planning"
   ],
   "Philosophy for Modern Life": [
-    "Wang Yangming's Radical Clarity: Why Your First Impulse is Your Best Guide to Action",
     "Judith Butler and the Art of Performing Your Authentic Self",
     "The Daily Tug-of-War: How Baruch Spinoza Helps You Stop Being Pulled by Every External Demand",
     "Epictetus and the 120 Minutes: Reclaiming Your Day from Uncontrollable Worries",
@@ -257,14 +256,12 @@
     "How Gottfried Leibniz Solves 3 Everyday Career Dilemmas",
     "How Corey Mohler Uses Socratic Comics to Rethink Modern Logic",
     "How Corey Mohler and Socratic Comics Untangle Modern Arguments",
-    "How Corey Mohler's Socratic Comics Deconstruct Internet Debates"
+    "How Corey Mohler's Socratic Comics Deconstruct Internet Debates",
+    "How Corey Mohler and Socratic Comics Untangle Modern Arguments"
   ],
   "_meta": {
-    "investing_progress": 117,
+    "investing_progress": 118,
     "recent_tickers": [
-      "VIG",
-      "SCHD",
-      "SDY",
       "VTI",
       "SCHD",
       "VXUS",
@@ -276,12 +273,12 @@
       "SDY",
       "IWY",
       "QQQ",
-      "SPY"
+      "SPY",
+      "SCHD",
+      "VYM",
+      "HDV"
     ],
     "recent_destinations": [
-      "Antigua, Caribbean",
-      "Highland Base Kerlingarfjöll, Iceland",
-      "Winooski, Vermont, USA",
       "Puerto Rico, USA",
       "Shanghai, China",
       "Banff, Alberta, Canada",
@@ -338,16 +335,19 @@
       "Kyoto, Japan",
       "Tomales Bay, United States",
       "Hertfordshire, United Kingdom",
-      "Central Java, Indonesia"
+      "Central Java, Indonesia",
+      "Cusco, Peru",
+      "Barcelona, Spain",
+      "Hertfordshire, United Kingdom"
     ],
     "recent_openings": {
       "Passive Income Investing": [
-        "Navigating AI Doubts and Fed Decisions for Steady Income Stock markets face two notable hurdles right now. Fresh AI doubts and the Federal Reserve's upcoming decisions on interest rates are creating widespread market jit",
         "Demystifying Dividend Irrelevance Theory When Markets Wobble Many people assume that receiving a cash dividend puts extra money straight into your pocket without any trade-offs, much like finding a twenty-dollar bill on ",
         "Recent Tech Earnings Shakes And Chip Sector Shifts Buying a basket of broad market funds feels entirely different than picking a single booming technology stock. While Broadcom reported massive growth with a two hundred ",
         "Understanding Dividend Irrelevance and Total Return Leaning over a polished wooden kitchen table on a chilly December evening, you sip a cup of hot chamomile tea while reviewing your portfolio statement under the soft gl",
         "Demystifying Total Return and Cash Payouts Many people assume that receiving a cash dividend puts extra money straight into your pocket without any trade-offs. In reality, that cash payout comes directly from corporate c",
-        "Current Market Corrections And What They Mean For Long Term Investors Stock market selloffs are never comfortable to watch unfold on your screen. Major U.S. benchmarks like the S&P 500 and the Nasdaq Composite recently s"
+        "Current Market Corrections And What They Mean For Long Term Investors Stock market selloffs are never comfortable to watch unfold on your screen. Major U.S. benchmarks like the S&P 500 and the Nasdaq Composite recently s",
+        "Understanding Dividend Realities Versus Selling Stock Shares Receiving a quarterly dividend check feels remarkably like finding free money in your account, much like discovering a forgotten twenty dollar bill in your win"
       ],
       "World News Simplified": [
         "Why Did Nvidia Shares Fall Following Chief Executive Jensen Huang's Testimony? Why are investors suddenly abandoning the world's most valuable chipmaker after years of record-breaking growth? Nvidia shares fell Monday by",
@@ -366,47 +366,47 @@
         "Most people assume that starting a prescription weight loss medication is a straightforward medical choice shared openly with a spouse. When a patient decides to seek help for their health, household transparency feels l"
       ],
       "Travel & Hidden Gems": [
-        "Standard beach resorts trade in predictable cocktails and sprawling concrete complexes, whereas towns like Loreto on the Sea of Cortez preserve a slower rhythm shaped by centuries of maritime history. Trading a crowded i",
         "How do you plan a trip that trades generic resorts for authentic local textures across diverse destinations? You look for spots where history, architecture, and daily life collide in unexpected ways. Travelers often sett",
         "Travel planning often begins with broad strokes, but the most memorable journeys are anchored by specific cultural textures that reward curiosity. Whether you are navigating ancient Newari brick lanes, walking beneath mi",
         "Planning a memorable trip in 2026 often comes down to choosing destinations where world-class design meets rich local culture, creating an effortless blend of adventure and relaxation. Whether you are navigating the UNES",
         "Planning an extraordinary trip often means choosing between rushing through a packed checklist or slowing down to savor a single cultural texture. Standard tourist traps trade in overpriced coffee and identical souvenir ",
-        "Tomales Bay and the Architectural Quiet of Northern California Most travelers assume that a proper coastal escape requires booking an expansive resort with a sprawling footprint and endless amenities. That assumption ign"
+        "Tomales Bay and the Architectural Quiet of Northern California Most travelers assume that a proper coastal escape requires booking an expansive resort with a sprawling footprint and endless amenities. That assumption ign",
+        "Travel planning is rarely just about checking off famous monuments. It is about dropping yourself directly into environments where history, culture, and architecture create an entirely distinct daily rhythm. Whether you "
       ],
       "Philosophy for Modern Life": [
-        "The Mind of a Universal Genius Gottfried Leibniz spent his days writing about calculus, metaphysics, and jurisprudence in the seventeenth and eighteenth centuries. Before he was famous for inventing binary systems and co",
         "How do you navigate a toxic office politics situation when every choice feels like choosing the lesser of two evils? When your manager plays favorites and company guidelines offer no real protection, you are left strande",
         "Marcus sits at his kitchen table at eleven o'clock at night. His laptop screen glows in the dark room. He stares at a spreadsheet where he must log billable hours for a client project. He spent four hours on a task that ",
         "What happens when ancient philosophy crashes into internet culture? When you encounter a complex moral dilemma online, how do you sort out the logic without losing your mind? You might turn to comic strips or digital art",
         "You are scrolling through your phone on a Tuesday evening when you spot a fierce debate in the comment section. Two strangers are shouting past each other about ethics, technology, and what constitutes a good life. It lo",
-        "The Anatomy of an Online Argument Scrolling through social media feels like reading a transcript of a courtroom trial where nobody knows the laws. You spot two strangers shouting past each other about ethics or technolog"
+        "The Anatomy of an Online Argument Scrolling through social media feels like reading a transcript of a courtroom trial where nobody knows the laws. You spot two strangers shouting past each other about ethics or technolog",
+        "Maya stares at her phone screen at eleven o'clock at night. A stranger on a social media forum just told her that her entire worldview on economics is built on intellectual bankruptcy. Her thumbs hover over the keyboard,"
       ]
     },
     "last_opening_style": {
-      "Passive Income Investing": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
+      "Passive Income Investing": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
       "World News Simplified": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead.",
       "Wellness and Self-Care": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead.",
-      "Travel & Hidden Gems": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
-      "Philosophy for Modern Life": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic."
+      "Travel & Hidden Gems": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
+      "Philosophy for Modern Life": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing."
     },
     "last_sentence_rhythm": {
-      "Passive Income Investing": "Deliberately alternate between very short sentences and longer explanatory ones.",
+      "Passive Income Investing": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
       "World News Simplified": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
       "Wellness and Self-Care": "Deliberately alternate between very short sentences and longer explanatory ones.",
-      "Travel & Hidden Gems": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
-      "Philosophy for Modern Life": "Favor short, punchy sentences throughout. Break ideas into small pieces."
+      "Travel & Hidden Gems": "Deliberately alternate between very short sentences and longer explanatory ones.",
+      "Philosophy for Modern Life": "Deliberately alternate between very short sentences and longer explanatory ones."
     },
     "last_structure": {
-      "Passive Income Investing": "Order: Market News → Investing Concept → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a heading written fresh for this post (not the generic part names).",
-      "Philosophy for Modern Life": "Layout: thinker first. Briefly who the thinker was and the one idea that matters here, then apply it to a concrete modern problem, then one small practice the reader can try this week. Use <h2> sections.",
-      "Travel & Hidden Gems": "Layout: one featured destination plus two alternatives.\n- The first destination gets about 60% of the post under its own <h2>, with 2-3 <h3> subsections (e.g. where to stay, what to do on day one, what locals do differently).\n- Then an <h2> presenting the other 2 destinations as alternatives with a similar feel, each under its own <h3>, shorter.\n- End with a compact <ul> comparing all 3 on safety, rough daily budget range, and best season.",
+      "Passive Income Investing": "Order: Investing Concept → New Asset Spotlight → Market News → ETF Picks, where the ETF picks explicitly follow from the market news just discussed. Each part under its own <h2> with a fresh heading. Present the 3 ETF picks as short paragraphs, not a bullet list.",
+      "Philosophy for Modern Life": "Layout: problem first. Open with a specific, relatable modern situation, then bring in the thinker as an unexpected answer to it, then show where the idea is limited or where critics push back. Use <h2> sections.",
+      "Travel & Hidden Gems": "Layout: three equal destinations.\n- One short connecting idea, then each of the 3 destinations under its own <h2> (destination name in the heading).\n- For each: what makes it special, one or two specific named neighborhoods or landmarks, how to get there, one practical tip, plus a short practical block covering safety level for travelers and approximate cost level (a meal and a night's stay as ranges). Title that block differently for each destination, or fold it into the paragraph.",
       "World News Simplified": "Layout: one lead story, then briefs.\n1. Open straight into the single most important story and give it roughly half the post under its own <h2>, with real context and background.\n2. Then an <h2> for shorter briefs: 2-4 other stories, each as its own <h3> with 1 short paragraph.\n3. End with one short paragraph (no heading) on what to watch in the coming days. No numbered headline list in this layout.",
       "Wellness and Self-Care": "Layout: belief vs evidence. Open with what most people assume about this topic, then use <h2> sections to walk through what the evidence actually suggests and what a sensible person could do differently."
     },
     "last_posted_at": {
-      "Passive Income Investing": "2026-12-15T08:28:36",
-      "Philosophy for Modern Life": "2026-12-15T08:28:04",
-      "Travel & Hidden Gems": "2026-12-16T04:59:59",
+      "Passive Income Investing": "2026-12-16T20:14:32",
+      "Philosophy for Modern Life": "2026-12-16T20:14:04",
+      "Travel & Hidden Gems": "2026-12-16T20:14:52",
       "World News Simplified": "2026-12-16T05:00:24",
       "Wellness and Self-Care": "2026-12-16T05:00:44"
     }
