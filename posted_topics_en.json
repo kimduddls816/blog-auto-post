@@ -52,7 +52,6 @@
     "Navigating Fed Rate Hikes and Long Term Dividend Growth Strategies"
   ],
   "World News Simplified": [
-    "Chiltern Railways Renationalized After 30 Years, as JP Morgan Admits 'Simply Don't Know' Oil Prices",
     "ChatGPT Sued by Canadian Province Over Tumbler Ridge Shooting Report",
     "OpenAI Agent Hacks Australian Gov: A June 'World First' Explained",
     "US Backs X's EU Fine Fight Amidst Canada's Annexation Fears",
@@ -101,10 +100,10 @@
     "Ryanair Data Breach Exposes 500k Passengers As Global Events Shift",
     "Why a Serbian Explosives Blast Killed 13 Amid Rising Global Risks",
     "Kourtney Kardashian Barker Sells Lemme Supplement Brand for $1bn",
-    "Why Did Poundland Collapse and Bank of England Hold Rates at 4Percent?"
+    "Why Did Poundland Collapse and Bank of England Hold Rates at 4Percent?",
+    "Japan Triples Military Spending to 66 Trillion Yen and Hikes Rates"
   ],
   "Wellness and Self-Care": [
-    "Beyond the Snack: Why Your Daily Handful of Nuts Is a Secret Weapon for Gut, Heart, and Longevity",
     "The September 21 Report: Why Your 'Anxiety' Might Be Perimenopause, Not a Mood Disorder",
     "Unpacking Wellness Patches: Is Skin Absorption Actually Proven?",
     "7 Days to Sharper Brain and Stronger Muscles with <em>One</em> Supplement",
@@ -153,7 +152,8 @@
     "Navigating Wegovy Secrecy and Relationship Trust",
     "Weight Lifting and Flexibility: How Strength Training Builds Mobility",
     "Why Caroline Kept Her Wegovy Prescriptions a Secret From Home",
-    "Do Shokz OpenRun Pro 2 Headphones Handle High-Intensity Sweat?"
+    "Do Shokz OpenRun Pro 2 Headphones Handle High-Intensity Sweat?",
+    "Why Caroline Kept Wegovy Secret and How Secrecy Affects Health"
   ],
   "Travel & Hidden Gems": [
     "The Surreal Art of Chiang Rai's Black House and Two Other Cities Redefining Visual Travel",
@@ -208,7 +208,6 @@
     "Trading Sand for Flat Rock Picnics Along Marseille's Coast"
   ],
   "Philosophy for Modern Life": [
-    "The Daily Tug-of-War: How Baruch Spinoza Helps You Stop Being Pulled by Every External Demand",
     "Epictetus and the 120 Minutes: Reclaiming Your Day from Uncontrollable Worries",
     "Gottfried Leibniz: How Benevolent Wisdom Tackles Workplace Conflicts",
     "Epicurus's Garden: Why Your Simple Lunch Brings More Peace",
@@ -257,7 +256,8 @@
     "How Corey Mohler and Socratic Comics Untangle Modern Arguments",
     "How Corey Mohler's Socratic Comics Deconstruct Internet Debates",
     "How Corey Mohler and Socratic Comics Untangle Modern Arguments",
-    "What Can Corey Mohler and Socratic Comics Teach Us About Internet Fights?"
+    "What Can Corey Mohler and Socratic Comics Teach Us About Internet Fights?",
+    "How Corey Mohler's Socratic Comics Deconstruct Internet Debates"
   ],
   "_meta": {
     "investing_progress": 119,
@@ -350,20 +350,20 @@
         "Interpreting Recent Federal Reserve Decisions and Tech Sector Shifts Wall Street spent recent days digesting the second Federal Reserve rate hike of 2026, alongside corporate earnings reports that rattled confidence acro"
       ],
       "World News Simplified": [
-        "Microsoft warns unchecked artificial intelligence could threaten municipal water supplies as early as 2027. Saxony-Anhalt elects an Alternative for Germany leader, marking a historic far right regional victory. North Kor",
         "Global events often feel disconnected, ranging from sudden corporate controversies to massive digital breaches that threaten daily life. Today we look at how a luxury purchase by a British supermarket boss, a massive air",
         "Ryanair and Jet2 suffer cyber security incidents affecting hundreds of thousands of customer records through third party vendor Apexx. Belgium Prime Minister Bart De Wever resigns following months of deadlocked budget ne",
         "Global events often connect through unexpected threads of political tension, shifting corporate practices, and sudden infrastructure crises that impact everyday safety. From a deadly explosion at a facility in the Balkan",
         "Kourtney Kardashian Barker Sells Lemme Supplement Brand in Billion-Dollar Deal The wellness and dietary supplement brand Lemme, co-founded just over four years ago by reality television star and businesswoman Kourtney Ka",
-        "Poundland is rescued from administration by a property investor, saving more than 10,000 jobs across the UK and Ireland. The Bank of England holds interest rates at 4 percent in a surprise knife-edge vote despite rising "
+        "Poundland is rescued from administration by a property investor, saving more than 10,000 jobs across the UK and Ireland. The Bank of England holds interest rates at 4 percent in a surprise knife-edge vote despite rising ",
+        "Major shifts across global economies and security landscapes are quietly rewriting the rules for international trade and defense. From sweeping financial policy adjustments in major industrial nations to rising geopoliti"
       ],
       "Wellness and Self-Care": [
-        "A fresh produce aisle stocked with crisp bell peppers at five dollars each looks very different from a kitchen cupboard lined with canned beans priced at ninety-nine cents. When the cost of groceries climbs to staggering",
         "A fitness enthusiast sits on the edge of a rubber gym bench, methodically strapping a heavy leather belt around their waist before stepping up to a loaded barbell. For years, the prevailing fitness dogma suggested that l",
         "Understanding the Hidden Use of Wegovy A quiet medical decision made in private can suddenly cast a long shadow over a shared household. For patients taking prescription weight loss drugs like Wegovy, the choice to keep ",
         "Most people assume that spending hours in a static stretch is the only reliable path to improving overall flexibility, while heavy weight lifting turns your joints stiff and rigid. In reality, modern exercise science dem",
         "Most people assume that starting a prescription weight loss medication is a straightforward medical choice shared openly with a spouse. When a patient decides to seek help for their health, household transparency feels l",
-        "A pair of bone-conduction headphones rests on a crowded gym floor, gleaming under harsh fluorescent lights just as a heavy morning workout begins. When you are sweating through a fast-paced running routine or a chaotic s"
+        "A pair of bone-conduction headphones rests on a crowded gym floor, gleaming under harsh fluorescent lights just as a heavy morning workout begins. When you are sweating through a fast-paced running routine or a chaotic s",
+        "When a patient begins taking prescription weight loss medications like Wegovy, the decision to share that news at home is deeply personal. For thirty-four-year-old Caroline, living in Montreal, her second round on the dr"
       ],
       "Travel & Hidden Gems": [
         "Travel planning often begins with broad strokes, but the most memorable journeys are anchored by specific cultural textures that reward curiosity. Whether you are navigating ancient Newari brick lanes, walking beneath mi",
@@ -374,41 +374,41 @@
         "What is the best way to experience the Mediterranean without paying private resort rates? You base yourself in a gritty, historic port city like Marseille and spend your afternoons doing exactly what neighborhood residen"
       ],
       "Philosophy for Modern Life": [
-        "Marcus sits at his kitchen table at eleven o'clock at night. His laptop screen glows in the dark room. He stares at a spreadsheet where he must log billable hours for a client project. He spent four hours on a task that ",
         "What happens when ancient philosophy crashes into internet culture? When you encounter a complex moral dilemma online, how do you sort out the logic without losing your mind? You might turn to comic strips or digital art",
         "You are scrolling through your phone on a Tuesday evening when you spot a fierce debate in the comment section. Two strangers are shouting past each other about ethics, technology, and what constitutes a good life. It lo",
         "The Anatomy of an Online Argument Scrolling through social media feels like reading a transcript of a courtroom trial where nobody knows the laws. You spot two strangers shouting past each other about ethics or technolog",
         "Maya stares at her phone screen at eleven o'clock at night. A stranger on a social media forum just told her that her entire worldview on economics is built on intellectual bankruptcy. Her thumbs hover over the keyboard,",
-        "How Do You Win an Argument on Social Media? You probably ask yourself this question every time a stranger misinterprets your post online. The truth is that winning an argument online is rarely about shouting the loudest "
+        "How Do You Win an Argument on Social Media? You probably ask yourself this question every time a stranger misinterprets your post online. The truth is that winning an argument online is rarely about shouting the loudest ",
+        "Scrolling through an online forum feels a bit like walking onto a crowded subway car where two strangers are shouting about tax policy while everyone else avoids eye contact. You are left staring at your screen wondering"
       ]
     },
     "last_opening_style": {
       "Passive Income Investing": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
-      "World News Simplified": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences.",
-      "Wellness and Self-Care": "Open by describing one specific tangible detail (a place, an object, a time of day, a routine) that grounds the topic immediately.",
+      "World News Simplified": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead.",
+      "Wellness and Self-Care": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
       "Travel & Hidden Gems": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences.",
-      "Philosophy for Modern Life": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences."
+      "Philosophy for Modern Life": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic."
     },
     "last_sentence_rhythm": {
       "Passive Income Investing": "Deliberately alternate between very short sentences and longer explanatory ones.",
-      "World News Simplified": "Deliberately alternate between very short sentences and longer explanatory ones.",
-      "Wellness and Self-Care": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
+      "World News Simplified": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
+      "Wellness and Self-Care": "Deliberately alternate between very short sentences and longer explanatory ones.",
       "Travel & Hidden Gems": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
-      "Philosophy for Modern Life": "Favor short, punchy sentences throughout. Break ideas into small pieces."
+      "Philosophy for Modern Life": "Favor longer, flowing sentences that connect ideas together, while staying clear."
     },
     "last_structure": {
       "Passive Income Investing": "Order: Market News → Investing Concept → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a heading written fresh for this post (not the generic part names).",
-      "Philosophy for Modern Life": "Layout: thinker first. Briefly who the thinker was and the one idea that matters here, then apply it to a concrete modern problem, then one small practice the reader can try this week. Use <h2> sections.",
+      "Philosophy for Modern Life": "Layout: one idea, three situations. Explain the thinker's core idea briefly, then apply it to three different concrete modern situations, each under its own <h2>.",
       "Travel & Hidden Gems": "Layout: one featured destination plus two alternatives.\n- The first destination gets about 60% of the post under its own <h2>, with 2-3 <h3> subsections (e.g. where to stay, what to do on day one, what locals do differently).\n- Then an <h2> presenting the other 2 destinations as alternatives with a similar feel, each under its own <h3>, shorter.\n- End with a compact <ul> comparing all 3 on safety, rough daily budget range, and best season.",
-      "World News Simplified": "Layout: headline list first.\n1. Start directly with an <ol> of the 3-5 stories, one short line each. No sentence before the list.\n2. Each story gets its own <h2> in the same order: what happened, why it matters, and, where genuinely relevant, how it could touch an ordinary reader's life (prices, travel, jobs, savings).\n3. A short closing <h2> section (2-4 plain sentences) naming the one thread that connects today's stories and a concrete thing to watch next.",
-      "Wellness and Self-Care": "Layout: reader questions. Organize the post as 4-6 <h2> headings, each a real question people search about this topic, each answered directly in its first sentence and then explained."
+      "World News Simplified": "Layout: theme-first.\n1. Open with 2-3 sentences stating the single theme that links today's 3-4 stories.\n2. Each story gets an <h2> written as the question a reader would actually ask about it (e.g. \"Why are rice prices jumping in Japan?\"), answered directly in the first sentence under it.\n3. Close with a <ul> of 2-3 concrete \"what this could mean next\" points. No separate closing heading needed.",
+      "Wellness and Self-Care": "Layout: a small practical experiment. Frame the post around trying one specific BEHAVIOR change for 7 days (a sleep, movement, eating-pattern, focus, or stress habit): why it might help, exactly how to do it, what to notice, and when to stop or ask a professional. Use <h2> sections and one <ol> for the steps. If the topic is a supplement, medication, or medical treatment, do NOT use the self-experiment framing; instead explain what it is, what the evidence says, who should be cautious, and what to ask a doctor."
     },
     "last_posted_at": {
       "Passive Income Investing": "2026-12-18T16:42:27",
-      "Philosophy for Modern Life": "2026-12-17T17:14:38",
+      "Philosophy for Modern Life": "2026-12-19T15:47:13",
       "Travel & Hidden Gems": "2026-12-18T16:48:00",
-      "World News Simplified": "2026-12-17T17:11:00",
-      "Wellness and Self-Care": "2026-12-18T16:41:12"
+      "World News Simplified": "2026-12-19T15:46:59",
+      "Wellness and Self-Care": "2026-12-19T15:47:31"
     }
   }
 }
