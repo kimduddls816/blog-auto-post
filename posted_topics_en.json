@@ -1,6 +1,5 @@
 {
   "Passive Income Investing": [
-    "Investing with Impact: ESG, Aristocrats, and Emerging Opportunities",
     "Smart Investing for AI Growth and Steady Dividends",
     "Semiconductor Stocks: Powering Your Passive Income Journey",
     "Steady Income: Investing in Renewable Energy and Dividend Growers",
@@ -49,7 +48,8 @@
     "Navigating Stock Market Drops With Steady Dividend Strategy",
     "Navigating Economic Slowdowns With Long Term Income Strategies",
     "Navigating Fed Rate Hikes and Long Term Dividend Growth Strategies",
-    "Navigating Correction Surges and Cybersecurity Stocks for Income"
+    "Navigating Correction Surges and Cybersecurity Stocks for Income",
+    "Navigating Corporate News and Long Term Income Strategies"
   ],
   "World News Simplified": [
     "OpenAI Agent Hacks Australian Gov: A June 'World First' Explained",
@@ -104,7 +104,6 @@
     "How OsmO and ChatGPT Make AI Phone Calls for Millions of People"
   ],
   "Wellness and Self-Care": [
-    "The September 21 Report: Why Your 'Anxiety' Might Be Perimenopause, Not a Mood Disorder",
     "Unpacking Wellness Patches: Is Skin Absorption Actually Proven?",
     "7 Days to Sharper Brain and Stronger Muscles with <em>One</em> Supplement",
     "GLP-1 Drugs and Your Bones: Insights from a 2026 Orthopaedic Study",
@@ -153,7 +152,8 @@
     "Weight Lifting and Flexibility: How Strength Training Builds Mobility",
     "Why Caroline Kept Her Wegovy Prescriptions a Secret From Home",
     "Do Shokz OpenRun Pro 2 Headphones Handle High-Intensity Sweat?",
-    "Why Caroline Kept Wegovy Secret and How Secrecy Affects Health"
+    "Why Caroline Kept Wegovy Secret and How Secrecy Affects Health",
+    "How Canned and Frozen Foods Save Money on Healthy Meals"
   ],
   "Travel & Hidden Gems": [
     "Halifax's Historic Homes, Mostar's Bridge, and Popayán's White City Charms",
@@ -208,7 +208,6 @@
     "Ski Chalets in Val d'Anniviers, Art in Memphis, and Puerto Williams"
   ],
   "Philosophy for Modern Life": [
-    "Epictetus and the 120 Minutes: Reclaiming Your Day from Uncontrollable Worries",
     "Gottfried Leibniz: How Benevolent Wisdom Tackles Workplace Conflicts",
     "Epicurus's Garden: Why Your Simple Lunch Brings More Peace",
     "Jean Baudrillard and the Truth Behind Faux Marble Counters",
@@ -257,14 +256,12 @@
     "How Corey Mohler's Socratic Comics Deconstruct Internet Debates",
     "How Corey Mohler and Socratic Comics Untangle Modern Arguments",
     "What Can Corey Mohler and Socratic Comics Teach Us About Internet Fights?",
-    "How Corey Mohler's Socratic Comics Deconstruct Internet Debates"
+    "How Corey Mohler's Socratic Comics Deconstruct Internet Debates",
+    "Why Corey Mohler's Socratic Comics Fix Your Late Night Arguments"
   ],
   "_meta": {
-    "investing_progress": 120,
+    "investing_progress": 121,
     "recent_tickers": [
-      "VIG",
-      "SCHD",
-      "SDY",
       "IWY",
       "QQQ",
       "SPY",
@@ -276,6 +273,9 @@
       "HDV",
       "NOBL",
       "VYM",
+      "SCHD",
+      "NOBL",
+      "VIG",
       "SCHD"
     ],
     "recent_destinations": [
@@ -342,12 +342,12 @@
     ],
     "recent_openings": {
       "Passive Income Investing": [
-        "Understanding Dividend Irrelevance and Total Return Leaning over a polished wooden kitchen table on a chilly December evening, you sip a cup of hot chamomile tea while reviewing your portfolio statement under the soft gl",
         "Demystifying Total Return and Cash Payouts Many people assume that receiving a cash dividend puts extra money straight into your pocket without any trade-offs. In reality, that cash payout comes directly from corporate c",
         "Current Market Corrections And What They Mean For Long Term Investors Stock market selloffs are never comfortable to watch unfold on your screen. Major U.S. benchmarks like the S&P 500 and the Nasdaq Composite recently s",
         "Understanding Dividend Realities Versus Selling Stock Shares Receiving a quarterly dividend check feels remarkably like finding free money in your account, much like discovering a forgotten twenty dollar bill in your win",
         "Interpreting Recent Federal Reserve Decisions and Tech Sector Shifts Wall Street spent recent days digesting the second Federal Reserve rate hike of 2026, alongside corporate earnings reports that rattled confidence acro",
-        "Decoding Total Return Versus Cash Payouts Sarah sits at her oak dining room table, reviewing her brokerage account statements while a winter rain taps against the window glass. She notices her technology holdings generat"
+        "Decoding Total Return Versus Cash Payouts Sarah sits at her oak dining room table, reviewing her brokerage account statements while a winter rain taps against the window glass. She notices her technology holdings generat",
+        "How Recent Corporate Shifts Impact Your Dividend Portfolio Stock markets never move in a straight line, and December brought a fresh reminder of how swiftly sentiment can change. Recent market commentary highlights poten"
       ],
       "World News Simplified": [
         "Ryanair and Jet2 suffer cyber security incidents affecting hundreds of thousands of customer records through third party vendor Apexx. Belgium Prime Minister Bart De Wever resigns following months of deadlocked budget ne",
@@ -358,12 +358,12 @@
         "Ukraine strikes the Crimean Bridge with missiles, halting rail traffic. The Maldives releases 16th-century documents to claim the Chagos Islands. Australia suffers a wave of cyber-attacks affecting major retailers and Ho"
       ],
       "Wellness and Self-Care": [
-        "A fitness enthusiast sits on the edge of a rubber gym bench, methodically strapping a heavy leather belt around their waist before stepping up to a loaded barbell. For years, the prevailing fitness dogma suggested that l",
         "Understanding the Hidden Use of Wegovy A quiet medical decision made in private can suddenly cast a long shadow over a shared household. For patients taking prescription weight loss drugs like Wegovy, the choice to keep ",
         "Most people assume that spending hours in a static stretch is the only reliable path to improving overall flexibility, while heavy weight lifting turns your joints stiff and rigid. In reality, modern exercise science dem",
         "Most people assume that starting a prescription weight loss medication is a straightforward medical choice shared openly with a spouse. When a patient decides to seek help for their health, household transparency feels l",
         "A pair of bone-conduction headphones rests on a crowded gym floor, gleaming under harsh fluorescent lights just as a heavy morning workout begins. When you are sweating through a fast-paced running routine or a chaotic s",
-        "When a patient begins taking prescription weight loss medications like Wegovy, the decision to share that news at home is deeply personal. For thirty-four-year-old Caroline, living in Montreal, her second round on the dr"
+        "When a patient begins taking prescription weight loss medications like Wegovy, the decision to share that news at home is deeply personal. For thirty-four-year-old Caroline, living in Montreal, her second round on the dr",
+        "Why do fresh produce sections at the grocery store cost a fortune compared to the middle aisles? Fresh items demand high labor, spoil quickly, and travel long distances. That adds a heavy markup to every single cart. Wha"
       ],
       "Travel & Hidden Gems": [
         "Planning a memorable trip in 2026 often comes down to choosing destinations where world-class design meets rich local culture, creating an effortless blend of adventure and relaxation. Whether you are navigating the UNES",
@@ -374,41 +374,41 @@
         "Travel planning usually relies on the promise of effortless perfection where every transfer connects and every view matches the brochure. That expectation ignores the logistical grit required to reach genuinely compellin"
       ],
       "Philosophy for Modern Life": [
-        "What happens when ancient philosophy crashes into internet culture? When you encounter a complex moral dilemma online, how do you sort out the logic without losing your mind? You might turn to comic strips or digital art",
         "You are scrolling through your phone on a Tuesday evening when you spot a fierce debate in the comment section. Two strangers are shouting past each other about ethics, technology, and what constitutes a good life. It lo",
         "The Anatomy of an Online Argument Scrolling through social media feels like reading a transcript of a courtroom trial where nobody knows the laws. You spot two strangers shouting past each other about ethics or technolog",
         "Maya stares at her phone screen at eleven o'clock at night. A stranger on a social media forum just told her that her entire worldview on economics is built on intellectual bankruptcy. Her thumbs hover over the keyboard,",
         "How Do You Win an Argument on Social Media? You probably ask yourself this question every time a stranger misinterprets your post online. The truth is that winning an argument online is rarely about shouting the loudest ",
-        "Scrolling through an online forum feels a bit like walking onto a crowded subway car where two strangers are shouting about tax policy while everyone else avoids eye contact. You are left staring at your screen wondering"
+        "Scrolling through an online forum feels a bit like walking onto a crowded subway car where two strangers are shouting about tax policy while everyone else avoids eye contact. You are left staring at your screen wondering",
+        "The blue glow of your smartphone illuminates the dark bedroom at eleven o'clock at night. Your thumbs hover furiously over the glass screen while you draft a blistering three-paragraph response to a stranger on an online"
       ]
     },
     "last_opening_style": {
-      "Passive Income Investing": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
+      "Passive Income Investing": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
       "World News Simplified": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
-      "Wellness and Self-Care": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
+      "Wellness and Self-Care": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences.",
       "Travel & Hidden Gems": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
-      "Philosophy for Modern Life": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic."
+      "Philosophy for Modern Life": "Open by describing one specific tangible detail (a place, an object, a time of day, a routine) that grounds the topic immediately."
     },
     "last_sentence_rhythm": {
-      "Passive Income Investing": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
+      "Passive Income Investing": "Deliberately alternate between very short sentences and longer explanatory ones.",
       "World News Simplified": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
-      "Wellness and Self-Care": "Deliberately alternate between very short sentences and longer explanatory ones.",
+      "Wellness and Self-Care": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
       "Travel & Hidden Gems": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
-      "Philosophy for Modern Life": "Favor longer, flowing sentences that connect ideas together, while staying clear."
+      "Philosophy for Modern Life": "Deliberately alternate between very short sentences and longer explanatory ones."
     },
     "last_structure": {
-      "Passive Income Investing": "Order: Investing Concept first (connect it to today's market in one line) → Market News → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a fresh heading.",
-      "Philosophy for Modern Life": "Layout: one idea, three situations. Explain the thinker's core idea briefly, then apply it to three different concrete modern situations, each under its own <h2>.",
+      "Passive Income Investing": "Order: Market News → Investing Concept → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a heading written fresh for this post (not the generic part names).",
+      "Philosophy for Modern Life": "Layout: problem first. Open with a specific, relatable modern situation, then bring in the thinker as an unexpected answer to it, then show where the idea is limited or where critics push back. Use <h2> sections.",
       "Travel & Hidden Gems": "Layout: three equal destinations.\n- One short connecting idea, then each of the 3 destinations under its own <h2> (destination name in the heading).\n- For each: what makes it special, one or two specific named neighborhoods or landmarks, how to get there, one practical tip, plus a short practical block covering safety level for travelers and approximate cost level (a meal and a night's stay as ranges). Title that block differently for each destination, or fold it into the paragraph.",
       "World News Simplified": "Layout: headline list first.\n1. Start directly with an <ol> of the 3-5 stories, one short line each. No sentence before the list.\n2. Each story gets its own <h2> in the same order: what happened, why it matters, and, where genuinely relevant, how it could touch an ordinary reader's life (prices, travel, jobs, savings).\n3. A short closing <h2> section (2-4 plain sentences) naming the one thread that connects today's stories and a concrete thing to watch next.",
-      "Wellness and Self-Care": "Layout: a small practical experiment. Frame the post around trying one specific BEHAVIOR change for 7 days (a sleep, movement, eating-pattern, focus, or stress habit): why it might help, exactly how to do it, what to notice, and when to stop or ask a professional. Use <h2> sections and one <ol> for the steps. If the topic is a supplement, medication, or medical treatment, do NOT use the self-experiment framing; instead explain what it is, what the evidence says, who should be cautious, and what to ask a doctor."
+      "Wellness and Self-Care": "Layout: deep dive. Explain what the new research or trend actually found (only as described in the source summary), what it does NOT show, and how to apply it, each under its own <h2>."
     },
     "last_posted_at": {
-      "Passive Income Investing": "2026-12-20T16:01:49",
-      "Philosophy for Modern Life": "2026-12-19T15:47:13",
+      "Passive Income Investing": "2026-12-21T20:10:41",
+      "Philosophy for Modern Life": "2026-12-21T20:09:21",
       "Travel & Hidden Gems": "2026-12-20T16:02:21",
       "World News Simplified": "2026-12-20T16:02:34",
-      "Wellness and Self-Care": "2026-12-19T15:47:31"
+      "Wellness and Self-Care": "2026-12-21T20:10:26"
     }
   }
 }
