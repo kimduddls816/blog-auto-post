@@ -208,7 +208,6 @@
     "Ski Chalets in Val d'Anniviers, Art in Memphis, and Puerto Williams"
   ],
   "Philosophy for Modern Life": [
-    "Gottfried Leibniz: How Benevolent Wisdom Tackles Workplace Conflicts",
     "Epicurus's Garden: Why Your Simple Lunch Brings More Peace",
     "Jean Baudrillard and the Truth Behind Faux Marble Counters",
     "Heraclitus and the River: Why Your Identity is Never Set in Stone",
@@ -257,7 +256,8 @@
     "How Corey Mohler and Socratic Comics Untangle Modern Arguments",
     "What Can Corey Mohler and Socratic Comics Teach Us About Internet Fights?",
     "How Corey Mohler's Socratic Comics Deconstruct Internet Debates",
-    "Why Corey Mohler's Socratic Comics Fix Your Late Night Arguments"
+    "Why Corey Mohler's Socratic Comics Fix Your Late Night Arguments",
+    "How John Steinbeck and Ed Ricketts Fix Your Worst Career Anxiety"
   ],
   "_meta": {
     "investing_progress": 121,
@@ -374,12 +374,12 @@
         "Travel planning usually relies on the promise of effortless perfection where every transfer connects and every view matches the brochure. That expectation ignores the logistical grit required to reach genuinely compellin"
       ],
       "Philosophy for Modern Life": [
-        "You are scrolling through your phone on a Tuesday evening when you spot a fierce debate in the comment section. Two strangers are shouting past each other about ethics, technology, and what constitutes a good life. It lo",
         "The Anatomy of an Online Argument Scrolling through social media feels like reading a transcript of a courtroom trial where nobody knows the laws. You spot two strangers shouting past each other about ethics or technolog",
         "Maya stares at her phone screen at eleven o'clock at night. A stranger on a social media forum just told her that her entire worldview on economics is built on intellectual bankruptcy. Her thumbs hover over the keyboard,",
         "How Do You Win an Argument on Social Media? You probably ask yourself this question every time a stranger misinterprets your post online. The truth is that winning an argument online is rarely about shouting the loudest ",
         "Scrolling through an online forum feels a bit like walking onto a crowded subway car where two strangers are shouting about tax policy while everyone else avoids eye contact. You are left staring at your screen wondering",
-        "The blue glow of your smartphone illuminates the dark bedroom at eleven o'clock at night. Your thumbs hover furiously over the glass screen while you draft a blistering three-paragraph response to a stranger on an online"
+        "The blue glow of your smartphone illuminates the dark bedroom at eleven o'clock at night. Your thumbs hover furiously over the glass screen while you draft a blistering three-paragraph response to a stranger on an online",
+        "The Sea of Cortez and the Weight of Overthinking In the early spring of 1940, the American novelist John Steinbeck sailed the turbulent waters of the Gulf of California, also known as the Sea of Cortez, alongside his clo"
       ]
     },
     "last_opening_style": {
@@ -387,25 +387,25 @@
       "World News Simplified": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
       "Wellness and Self-Care": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences.",
       "Travel & Hidden Gems": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
-      "Philosophy for Modern Life": "Open by describing one specific tangible detail (a place, an object, a time of day, a routine) that grounds the topic immediately."
+      "Philosophy for Modern Life": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing."
     },
     "last_sentence_rhythm": {
       "Passive Income Investing": "Deliberately alternate between very short sentences and longer explanatory ones.",
       "World News Simplified": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
       "Wellness and Self-Care": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
       "Travel & Hidden Gems": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
-      "Philosophy for Modern Life": "Deliberately alternate between very short sentences and longer explanatory ones."
+      "Philosophy for Modern Life": "Favor longer, flowing sentences that connect ideas together, while staying clear."
     },
     "last_structure": {
       "Passive Income Investing": "Order: Market News → Investing Concept → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a heading written fresh for this post (not the generic part names).",
-      "Philosophy for Modern Life": "Layout: problem first. Open with a specific, relatable modern situation, then bring in the thinker as an unexpected answer to it, then show where the idea is limited or where critics push back. Use <h2> sections.",
+      "Philosophy for Modern Life": "Layout: thinker first. Briefly who the thinker was and the one idea that matters here, then apply it to a concrete modern problem, then one small practice the reader can try this week. Use <h2> sections.",
       "Travel & Hidden Gems": "Layout: three equal destinations.\n- One short connecting idea, then each of the 3 destinations under its own <h2> (destination name in the heading).\n- For each: what makes it special, one or two specific named neighborhoods or landmarks, how to get there, one practical tip, plus a short practical block covering safety level for travelers and approximate cost level (a meal and a night's stay as ranges). Title that block differently for each destination, or fold it into the paragraph.",
       "World News Simplified": "Layout: headline list first.\n1. Start directly with an <ol> of the 3-5 stories, one short line each. No sentence before the list.\n2. Each story gets its own <h2> in the same order: what happened, why it matters, and, where genuinely relevant, how it could touch an ordinary reader's life (prices, travel, jobs, savings).\n3. A short closing <h2> section (2-4 plain sentences) naming the one thread that connects today's stories and a concrete thing to watch next.",
       "Wellness and Self-Care": "Layout: deep dive. Explain what the new research or trend actually found (only as described in the source summary), what it does NOT show, and how to apply it, each under its own <h2>."
     },
     "last_posted_at": {
       "Passive Income Investing": "2026-12-21T20:10:41",
-      "Philosophy for Modern Life": "2026-12-21T20:09:21",
+      "Philosophy for Modern Life": "2026-12-22T18:02:00",
       "Travel & Hidden Gems": "2026-12-20T16:02:21",
       "World News Simplified": "2026-12-20T16:02:34",
       "Wellness and Self-Care": "2026-12-21T20:10:26"
