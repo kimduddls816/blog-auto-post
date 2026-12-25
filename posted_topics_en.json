@@ -1,6 +1,5 @@
 {
   "Passive Income Investing": [
-    "Semiconductor Stocks: Powering Your Passive Income Journey",
     "Steady Income: Investing in Renewable Energy and Dividend Growers",
     "Building Passive Income: Investing in Healthcare and Growing Dividends",
     "Passive Income Pathways: Understanding Crypto and Reliable Dividends",
@@ -49,10 +48,10 @@
     "Navigating Fed Rate Hikes and Long Term Dividend Growth Strategies",
     "Navigating Correction Surges and Cybersecurity Stocks for Income",
     "Navigating Corporate News and Long Term Income Strategies",
-    "Turning Real Estate Cash Into Steady Dividend Portfolios"
+    "Turning Real Estate Cash Into Steady Dividend Portfolios",
+    "Transitioning From Real Estate To Dividend Stocks For Income"
   ],
   "World News Simplified": [
-    "US Backs X's EU Fine Fight Amidst Canada's Annexation Fears",
     "US Rejection Delays Hormuz Reopening, Keeps Oil Prices High",
     "Spain's 2030 Eviction Ban: A New Front in Global Housing Battles",
     "AI Guides Bioweapon Creation as Ukraine's Power Grid Attacked",
@@ -101,10 +100,10 @@
     "Why Did Poundland Collapse and Bank of England Hold Rates at 4Percent?",
     "Japan Triples Military Spending to 66 Trillion Yen and Hikes Rates",
     "How OsmO and ChatGPT Make AI Phone Calls for Millions of People",
-    "Why Anthropic AI Agents and Trump Washington Property Deals Made News"
+    "Why Anthropic AI Agents and Trump Washington Property Deals Made News",
+    "Why Ottawa Advised Canadians to Keep Cash on Hand Now"
   ],
   "Wellness and Self-Care": [
-    "7 Days to Sharper Brain and Stronger Muscles with <em>One</em> Supplement",
     "GLP-1 Drugs and Your Bones: Insights from a 2026 Orthopaedic Study",
     "Making Healthy Meals Easy: The Power of Canned and Frozen Foods",
     "AI Anxiety: How Therapists Are Addressing Your Tech Worries",
@@ -153,7 +152,8 @@
     "Do Shokz OpenRun Pro 2 Headphones Handle High-Intensity Sweat?",
     "Why Caroline Kept Wegovy Secret and How Secrecy Affects Health",
     "How Canned and Frozen Foods Save Money on Healthy Meals",
-    "Mastering the Squish the Bug Exercise for Better Glute Health"
+    "Mastering the Squish the Bug Exercise for Better Glute Health",
+    "Can Allulose Sweetener Cause Stomach Pain and Digestive Trouble?"
   ],
   "Travel & Hidden Gems": [
     "Washington's Alpine Wildflowers, Aruba's Coastal Caves, and Ecuador's Volcanic Peaks",
@@ -260,11 +260,8 @@
     "How Whole-Brain Modelling Explains Your Late Night Career Dread"
   ],
   "_meta": {
-    "investing_progress": 122,
+    "investing_progress": 123,
     "recent_tickers": [
-      "SCHD",
-      "VYM",
-      "HDV",
       "VIG",
       "SCHD",
       "HDV",
@@ -276,7 +273,10 @@
       "SCHD",
       "NOBL",
       "VYM",
-      "SCHD"
+      "SCHD",
+      "NOBL",
+      "VYM",
+      "VIG"
     ],
     "recent_destinations": [
       "Tulum, Mexico",
@@ -342,28 +342,28 @@
     ],
     "recent_openings": {
       "Passive Income Investing": [
-        "Current Market Corrections And What They Mean For Long Term Investors Stock market selloffs are never comfortable to watch unfold on your screen. Major U.S. benchmarks like the S&P 500 and the Nasdaq Composite recently s",
         "Understanding Dividend Realities Versus Selling Stock Shares Receiving a quarterly dividend check feels remarkably like finding free money in your account, much like discovering a forgotten twenty dollar bill in your win",
         "Interpreting Recent Federal Reserve Decisions and Tech Sector Shifts Wall Street spent recent days digesting the second Federal Reserve rate hike of 2026, alongside corporate earnings reports that rattled confidence acro",
         "Decoding Total Return Versus Cash Payouts Sarah sits at her oak dining room table, reviewing her brokerage account statements while a winter rain taps against the window glass. She notices her technology holdings generat",
         "How Recent Corporate Shifts Impact Your Dividend Portfolio Stock markets never move in a straight line, and December brought a fresh reminder of how swiftly sentiment can change. Recent market commentary highlights poten",
-        "Decoding the Mechanics of Cash Payouts Versus Stock Sales Stock markets recently extended gains as the broader market pushed higher before the holiday break, fueled by a U.S. and China trade truce extension. When you wat"
+        "Decoding the Mechanics of Cash Payouts Versus Stock Sales Stock markets recently extended gains as the broader market pushed higher before the holiday break, fueled by a U.S. and China trade truce extension. When you wat",
+        "Shifting Market Realities For Large Real Estate Sellers Sitting at a kitchen table with a stack of closing documents after selling a property for two and a half million dollars brings an immediate wave of both relief and"
       ],
       "World News Simplified": [
-        "Global events often connect through unexpected threads of political tension, shifting corporate practices, and sudden infrastructure crises that impact everyday safety. From a deadly explosion at a facility in the Balkan",
         "Kourtney Kardashian Barker Sells Lemme Supplement Brand in Billion-Dollar Deal The wellness and dietary supplement brand Lemme, co-founded just over four years ago by reality television star and businesswoman Kourtney Ka",
         "Poundland is rescued from administration by a property investor, saving more than 10,000 jobs across the UK and Ireland. The Bank of England holds interest rates at 4 percent in a surprise knife-edge vote despite rising ",
         "Major shifts across global economies and security landscapes are quietly rewriting the rules for international trade and defense. From sweeping financial policy adjustments in major industrial nations to rising geopoliti",
         "Ukraine strikes the Crimean Bridge with missiles, halting rail traffic. The Maldives releases 16th-century documents to claim the Chagos Islands. Australia suffers a wave of cyber-attacks affecting major retailers and Ho",
-        "Global events often hinge on quiet administrative decisions and technical tests that rarely make the main evening news broadcast. From high stakes artificial intelligence laboratory audits to controversial real estate tr"
+        "Global events often hinge on quiet administrative decisions and technical tests that rarely make the main evening news broadcast. From high stakes artificial intelligence laboratory audits to controversial real estate tr",
+        "Canada Urges Cash Backups Amid Cyber Attack Warnings Ottawa recently advised Canadian residents to keep a modest amount of physical cash on hand. The warning points to potential cyber attacks or digital outages that coul"
       ],
       "Wellness and Self-Care": [
-        "Most people assume that spending hours in a static stretch is the only reliable path to improving overall flexibility, while heavy weight lifting turns your joints stiff and rigid. In reality, modern exercise science dem",
         "Most people assume that starting a prescription weight loss medication is a straightforward medical choice shared openly with a spouse. When a patient decides to seek help for their health, household transparency feels l",
         "A pair of bone-conduction headphones rests on a crowded gym floor, gleaming under harsh fluorescent lights just as a heavy morning workout begins. When you are sweating through a fast-paced running routine or a chaotic s",
         "When a patient begins taking prescription weight loss medications like Wegovy, the decision to share that news at home is deeply personal. For thirty-four-year-old Caroline, living in Montreal, her second round on the dr",
         "Why do fresh produce sections at the grocery store cost a fortune compared to the middle aisles? Fresh items demand high labor, spoil quickly, and travel long distances. That adds a heavy markup to every single cart. Wha",
-        "Most people assume that building stronger glutes requires heavy barbell hip thrusts or deep Bulgarian split squats. In reality, traditional lower body routines often miss an essential plane of motion entirely by ignoring"
+        "Most people assume that building stronger glutes requires heavy barbell hip thrusts or deep Bulgarian split squats. In reality, traditional lower body routines often miss an essential plane of motion entirely by ignoring",
+        "A home baker in Chicago pours a white crystalline powder into a bowl of morning oatmeal, hoping to cut sugar without sacrificing sweetness. Within an hour, a sharp cramp hits the lower abdomen, accompanied by unexpected "
       ],
       "Travel & Hidden Gems": [
         "Tomales Bay and the Architectural Quiet of Northern California Most travelers assume that a proper coastal escape requires booking an expansive resort with a sprawling footprint and endless amenities. That assumption ign",
@@ -383,32 +383,32 @@
       ]
     },
     "last_opening_style": {
-      "Passive Income Investing": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead.",
-      "World News Simplified": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
-      "Wellness and Self-Care": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
+      "Passive Income Investing": "Open by describing one specific tangible detail (a place, an object, a time of day, a routine) that grounds the topic immediately.",
+      "World News Simplified": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead.",
+      "Wellness and Self-Care": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
       "Travel & Hidden Gems": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
       "Philosophy for Modern Life": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences."
     },
     "last_sentence_rhythm": {
-      "Passive Income Investing": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
-      "World News Simplified": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
-      "Wellness and Self-Care": "Deliberately alternate between very short sentences and longer explanatory ones.",
+      "Passive Income Investing": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
+      "World News Simplified": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
+      "Wellness and Self-Care": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
       "Travel & Hidden Gems": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
       "Philosophy for Modern Life": "Favor short, punchy sentences throughout. Break ideas into small pieces."
     },
     "last_structure": {
-      "Passive Income Investing": "Order: Investing Concept first (connect it to today's market in one line) → Market News → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a fresh heading.",
+      "Passive Income Investing": "Order: Market News → Investing Concept → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a heading written fresh for this post (not the generic part names).",
       "Philosophy for Modern Life": "Layout: one idea, three situations. Explain the thinker's core idea briefly, then apply it to three different concrete modern situations, each under its own <h2>.",
       "Travel & Hidden Gems": "Layout: one featured destination plus two alternatives.\n- The first destination gets about 60% of the post under its own <h2>, with 2-3 <h3> subsections (e.g. where to stay, what to do on day one, what locals do differently).\n- Then an <h2> presenting the other 2 destinations as alternatives with a similar feel, each under its own <h3>, shorter.\n- End with a compact <ul> comparing all 3 on safety, rough daily budget range, and best season.",
-      "World News Simplified": "Layout: theme-first.\n1. Open with 2-3 sentences stating the single theme that links today's 3-4 stories.\n2. Each story gets an <h2> written as the question a reader would actually ask about it (e.g. \"Why are rice prices jumping in Japan?\"), answered directly in the first sentence under it.\n3. Close with a <ul> of 2-3 concrete \"what this could mean next\" points. No separate closing heading needed.",
-      "Wellness and Self-Care": "Layout: belief vs evidence. Open with what most people assume about this topic, then use <h2> sections to walk through what the evidence actually suggests and what a sensible person could do differently."
+      "World News Simplified": "Layout: one lead story, then briefs.\n1. Open straight into the single most important story and give it roughly half the post under its own <h2>, with real context and background.\n2. Then an <h2> for shorter briefs: 2-4 other stories, each as its own <h3> with 1 short paragraph.\n3. End with one short paragraph (no heading) on what to watch in the coming days. No numbered headline list in this layout.",
+      "Wellness and Self-Care": "Layout: reader questions. Organize the post as 4-6 <h2> headings, each a real question people search about this topic, each answered directly in its first sentence and then explained."
     },
     "last_posted_at": {
-      "Passive Income Investing": "2026-12-24T17:38:07",
+      "Passive Income Investing": "2026-12-25T17:36:50",
       "Philosophy for Modern Life": "2026-12-24T17:38:26",
       "Travel & Hidden Gems": "2026-12-24T17:38:46",
-      "World News Simplified": "2026-12-23T17:51:17",
-      "Wellness and Self-Care": "2026-12-23T17:51:55"
+      "World News Simplified": "2026-12-25T17:35:42",
+      "Wellness and Self-Care": "2026-12-25T17:36:30"
     }
   }
 }
