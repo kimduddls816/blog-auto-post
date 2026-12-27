@@ -1,6 +1,5 @@
 {
   "Passive Income Investing": [
-    "Steady Income: Investing in Renewable Energy and Dividend Growers",
     "Building Passive Income: Investing in Healthcare and Growing Dividends",
     "Passive Income Pathways: Understanding Crypto and Reliable Dividends",
     "Steady Wealth: Navigating Global Supply Chains for Passive Income",
@@ -49,7 +48,8 @@
     "Navigating Correction Surges and Cybersecurity Stocks for Income",
     "Navigating Corporate News and Long Term Income Strategies",
     "Turning Real Estate Cash Into Steady Dividend Portfolios",
-    "Transitioning From Real Estate To Dividend Stocks For Income"
+    "Transitioning From Real Estate To Dividend Stocks For Income",
+    "How Dividend Irrelevance Theory Explains Your Portfolio"
   ],
   "World News Simplified": [
     "Spain's 2030 Eviction Ban: A New Front in Global Housing Battles",
@@ -104,7 +104,6 @@
     "Why Did Imperial Brands Agree To A 30 Billion Pound Takeover?"
   ],
   "Wellness and Self-Care": [
-    "GLP-1 Drugs and Your Bones: Insights from a 2026 Orthopaedic Study",
     "Making Healthy Meals Easy: The Power of Canned and Frozen Foods",
     "AI Anxiety: How Therapists Are Addressing Your Tech Worries",
     "7-Day Pantry Challenge: Crafting Healthy Meals from Canned and Frozen Foods",
@@ -153,7 +152,8 @@
     "Why Caroline Kept Wegovy Secret and How Secrecy Affects Health",
     "How Canned and Frozen Foods Save Money on Healthy Meals",
     "Mastering the Squish the Bug Exercise for Better Glute Health",
-    "Can Allulose Sweetener Cause Stomach Pain and Digestive Trouble?"
+    "Can Allulose Sweetener Cause Stomach Pain and Digestive Trouble?",
+    "Why Hangover Supplements Often Fail to Stop Next-Day Misery"
   ],
   "Travel & Hidden Gems": [
     "From Chilean Street Art to Japan's Bamboo Groves: Three Distinct Global Journeys",
@@ -208,7 +208,6 @@
     "Why Mexico City, Tuscia, and Chania Offer Better Spring Escapes"
   ],
   "Philosophy for Modern Life": [
-    "Heraclitus and the River: Why Your Identity is Never Set in Stone",
     "The Unspoken Wisdom of Your Body: Massumi and Sedgwick on Overcoming Modern Overwhelm",
     "Leibniz's Three Keys to Fairer Online Arguments: Wisdom, Justice, Charity",
     "Theodor Adorno: Unmasking Your 'Always-On' Hustle as False Freedom",
@@ -257,14 +256,12 @@
     "Why Corey Mohler's Socratic Comics Fix Your Late Night Arguments",
     "How John Steinbeck and Ed Ricketts Fix Your Worst Career Anxiety",
     "How Whole-Brain Modelling Explains Your Late Night Career Dread",
-    "How John Steinbeck and Ed Ricketts Solved My Dread of Future Planning"
+    "How John Steinbeck and Ed Ricketts Solved My Dread of Future Planning",
+    "How John Steinbeck and Ed Ricketts Cure Your Sunday Scaries"
   ],
   "_meta": {
-    "investing_progress": 123,
+    "investing_progress": 124,
     "recent_tickers": [
-      "VIG",
-      "SCHD",
-      "HDV",
       "NOBL",
       "VYM",
       "SCHD",
@@ -276,7 +273,10 @@
       "SCHD",
       "NOBL",
       "VYM",
-      "VIG"
+      "VIG",
+      "VYM",
+      "SCHD",
+      "HDV"
     ],
     "recent_destinations": [
       "Stockholm, Sweden",
@@ -342,12 +342,12 @@
     ],
     "recent_openings": {
       "Passive Income Investing": [
-        "Understanding Dividend Realities Versus Selling Stock Shares Receiving a quarterly dividend check feels remarkably like finding free money in your account, much like discovering a forgotten twenty dollar bill in your win",
         "Interpreting Recent Federal Reserve Decisions and Tech Sector Shifts Wall Street spent recent days digesting the second Federal Reserve rate hike of 2026, alongside corporate earnings reports that rattled confidence acro",
         "Decoding Total Return Versus Cash Payouts Sarah sits at her oak dining room table, reviewing her brokerage account statements while a winter rain taps against the window glass. She notices her technology holdings generat",
         "How Recent Corporate Shifts Impact Your Dividend Portfolio Stock markets never move in a straight line, and December brought a fresh reminder of how swiftly sentiment can change. Recent market commentary highlights poten",
         "Decoding the Mechanics of Cash Payouts Versus Stock Sales Stock markets recently extended gains as the broader market pushed higher before the holiday break, fueled by a U.S. and China trade truce extension. When you wat",
-        "Shifting Market Realities For Large Real Estate Sellers Sitting at a kitchen table with a stack of closing documents after selling a property for two and a half million dollars brings an immediate wave of both relief and"
+        "Shifting Market Realities For Large Real Estate Sellers Sitting at a kitchen table with a stack of closing documents after selling a property for two and a half million dollars brings an immediate wave of both relief and",
+        "Understanding Dividend Irrelevance Theory in Long Term Investing Investors often argue fiercely about whether cash payouts or capital gains build better long term wealth. Nobel laureates Franco Modigliani and Merton Mill"
       ],
       "World News Simplified": [
         "Poundland is rescued from administration by a property investor, saving more than 10,000 jobs across the UK and Ireland. The Bank of England holds interest rates at 4 percent in a surprise knife-edge vote despite rising ",
@@ -358,12 +358,12 @@
         "Global markets face a wave of structural shifts as major corporate buyouts, escalating trade restrictions, and renewed military conflicts reshape international relations. These events demonstrate how supply chain pressur"
       ],
       "Wellness and Self-Care": [
-        "Most people assume that starting a prescription weight loss medication is a straightforward medical choice shared openly with a spouse. When a patient decides to seek help for their health, household transparency feels l",
         "A pair of bone-conduction headphones rests on a crowded gym floor, gleaming under harsh fluorescent lights just as a heavy morning workout begins. When you are sweating through a fast-paced running routine or a chaotic s",
         "When a patient begins taking prescription weight loss medications like Wegovy, the decision to share that news at home is deeply personal. For thirty-four-year-old Caroline, living in Montreal, her second round on the dr",
         "Why do fresh produce sections at the grocery store cost a fortune compared to the middle aisles? Fresh items demand high labor, spoil quickly, and travel long distances. That adds a heavy markup to every single cart. Wha",
         "Most people assume that building stronger glutes requires heavy barbell hip thrusts or deep Bulgarian split squats. In reality, traditional lower body routines often miss an essential plane of motion entirely by ignoring",
-        "A home baker in Chicago pours a white crystalline powder into a bowl of morning oatmeal, hoping to cut sugar without sacrificing sweetness. Within an hour, a sharp cramp hits the lower abdomen, accompanied by unexpected "
+        "A home baker in Chicago pours a white crystalline powder into a bowl of morning oatmeal, hoping to cut sugar without sacrificing sweetness. Within an hour, a sharp cramp hits the lower abdomen, accompanied by unexpected ",
+        "A foil packet of chewable tablets sits on a bathroom counter at two in the morning, right beside an empty pint glass. You swallow them with a quick gulp of tap water, hoping to bypass the inevitable headache, nausea, and"
       ],
       "Travel & Hidden Gems": [
         "Travel planning is rarely just about checking off famous monuments. It is about dropping yourself directly into environments where history, culture, and architecture create an entirely distinct daily rhythm. Whether you ",
@@ -374,41 +374,41 @@
         "Chasing Spring Warmth in Mexico City, Tuscia, and Chania Planning a shoulder season trip feels entirely different from booking a peak summer getaway, trading frantic crowds for lingering lunches and unhurried afternoons."
       ],
       "Philosophy for Modern Life": [
-        "How Do You Win an Argument on Social Media? You probably ask yourself this question every time a stranger misinterprets your post online. The truth is that winning an argument online is rarely about shouting the loudest ",
         "Scrolling through an online forum feels a bit like walking onto a crowded subway car where two strangers are shouting about tax policy while everyone else avoids eye contact. You are left staring at your screen wondering",
         "The blue glow of your smartphone illuminates the dark bedroom at eleven o'clock at night. Your thumbs hover furiously over the glass screen while you draft a blistering three-paragraph response to a stranger on an online",
         "The Sea of Cortez and the Weight of Overthinking In the early spring of 1940, the American novelist John Steinbeck sailed the turbulent waters of the Gulf of California, also known as the Sea of Cortez, alongside his clo",
         "Why do your long-term career predictions always seem to trigger intense anxiety late at night? Human brains are built to forecast an uncertain future using difficult past experiences, which often traps us in loops of wor",
-        "The blue digital glow of an alarm clock reads exactly 3:14 AM in a quiet bedroom. Staring at the ceiling, a heavy knot tightens in the chest while mapping out career projections, financial safety nets, and five-year goal"
+        "The blue digital glow of an alarm clock reads exactly 3:14 AM in a quiet bedroom. Staring at the ceiling, a heavy knot tightens in the chest while mapping out career projections, financial safety nets, and five-year goal",
+        "The alarm rings at 7:00 AM on Sunday, and instead of enjoying your morning coffee, your chest tightens. You are already calculating the deadlines, performance reviews, and client emails waiting for you on Monday morning."
       ]
     },
     "last_opening_style": {
-      "Passive Income Investing": "Open by describing one specific tangible detail (a place, an object, a time of day, a routine) that grounds the topic immediately.",
+      "Passive Income Investing": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
       "World News Simplified": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences.",
-      "Wellness and Self-Care": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
+      "Wellness and Self-Care": "Open by describing one specific tangible detail (a place, an object, a time of day, a routine) that grounds the topic immediately.",
       "Travel & Hidden Gems": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
-      "Philosophy for Modern Life": "Open by describing one specific tangible detail (a place, an object, a time of day, a routine) that grounds the topic immediately."
+      "Philosophy for Modern Life": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing."
     },
     "last_sentence_rhythm": {
-      "Passive Income Investing": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
+      "Passive Income Investing": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
       "World News Simplified": "Deliberately alternate between very short sentences and longer explanatory ones.",
-      "Wellness and Self-Care": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
+      "Wellness and Self-Care": "Deliberately alternate between very short sentences and longer explanatory ones.",
       "Travel & Hidden Gems": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
-      "Philosophy for Modern Life": "Deliberately alternate between very short sentences and longer explanatory ones."
+      "Philosophy for Modern Life": "Favor short, punchy sentences throughout. Break ideas into small pieces."
     },
     "last_structure": {
-      "Passive Income Investing": "Order: Market News → Investing Concept → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a heading written fresh for this post (not the generic part names).",
-      "Philosophy for Modern Life": "Layout: problem first. Open with a specific, relatable modern situation, then bring in the thinker as an unexpected answer to it, then show where the idea is limited or where critics push back. Use <h2> sections.",
+      "Passive Income Investing": "Order: Investing Concept → New Asset Spotlight → Market News → ETF Picks, where the ETF picks explicitly follow from the market news just discussed. Each part under its own <h2> with a fresh heading. Present the 3 ETF picks as short paragraphs, not a bullet list.",
+      "Philosophy for Modern Life": "Layout: one idea, three situations. Explain the thinker's core idea briefly, then apply it to three different concrete modern situations, each under its own <h2>.",
       "Travel & Hidden Gems": "Layout: theme-led comparison.\n- Pick one concrete theme that genuinely links the 3 destinations (e.g. a type of food, a slow-travel style, a season, a transport experience) and state it in the first two sentences.\n- Each destination gets an <h2> framed around how it delivers that theme, with specific named places and a practical tip.\n- End with an <h2> that helps the reader choose between them (\"pick X if..., pick Y if...\"), including safety and approximate costs for each.",
       "World News Simplified": "Layout: theme-first.\n1. Open with 2-3 sentences stating the single theme that links today's 3-4 stories.\n2. Each story gets an <h2> written as the question a reader would actually ask about it (e.g. \"Why are rice prices jumping in Japan?\"), answered directly in the first sentence under it.\n3. Close with a <ul> of 2-3 concrete \"what this could mean next\" points. No separate closing heading needed.",
-      "Wellness and Self-Care": "Layout: reader questions. Organize the post as 4-6 <h2> headings, each a real question people search about this topic, each answered directly in its first sentence and then explained."
+      "Wellness and Self-Care": "Layout: deep dive. Explain what the new research or trend actually found (only as described in the source summary), what it does NOT show, and how to apply it, each under its own <h2>."
     },
     "last_posted_at": {
-      "Passive Income Investing": "2026-12-25T17:36:50",
-      "Philosophy for Modern Life": "2026-12-26T16:49:05",
+      "Passive Income Investing": "2026-12-27T17:23:40",
+      "Philosophy for Modern Life": "2026-12-27T17:24:05",
       "Travel & Hidden Gems": "2026-12-26T16:49:34",
       "World News Simplified": "2026-12-26T16:50:09",
-      "Wellness and Self-Care": "2026-12-25T17:36:30"
+      "Wellness and Self-Care": "2026-12-27T17:23:15"
     }
   }
 }
