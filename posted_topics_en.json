@@ -1,6 +1,5 @@
 {
   "Passive Income Investing": [
-    "Passive Income Pathways: Understanding Crypto and Reliable Dividends",
     "Steady Wealth: Navigating Global Supply Chains for Passive Income",
     "Building Passive Income: Commodity Cycles, DRIPs, and Smart ETFs",
     "Passive Income Foundations: From Startups to Smart ETF Investing",
@@ -49,10 +48,10 @@
     "Turning Real Estate Cash Into Steady Dividend Portfolios",
     "Transitioning From Real Estate To Dividend Stocks For Income",
     "How Dividend Irrelevance Theory Explains Your Portfolio",
-    "Navigating Holiday Market Dips And Long Term Wealth Building"
+    "Navigating Holiday Market Dips And Long Term Wealth Building",
+    "How Tax Loss Harvesting Supercharges Your Long Term Portfolio"
   ],
   "World News Simplified": [
-    "Flydubai's 17,000-Foot Plunge and OpenAI's Researcher Firings",
     "Yemen Conflict Threatens Bab al-Mandab Oil Shipping",
     "US Military's First Firing Squad in 60 Years and Hollywood's $110 Billion Shake-Up",
     "Unprecedented Execution Failure; 30 Civilians Die in Ukraine Attack",
@@ -101,7 +100,8 @@
     "Why Ottawa Advised Canadians to Keep Cash on Hand Now",
     "Why Did Imperial Brands Agree To A 30 Billion Pound Takeover?",
     "Radomir Saičić Wins With 83.7 Percent As Serbian Students Take Power",
-    "How Google Lost Gemini 4 Code in a Holiday Cyber Attack"
+    "How Google Lost Gemini 4 Code in a Holiday Cyber Attack",
+    "Why Oil Prices Jumped 6 Percent After US Talks on Iran"
   ],
   "Wellness and Self-Care": [
     "7-Day Pantry Challenge: Crafting Healthy Meals from Canned and Frozen Foods",
@@ -208,7 +208,6 @@
     "Why Rabaul, Dublin, and Yellowstone Offer Three Radically Different Escapes"
   ],
   "Philosophy for Modern Life": [
-    "Leibniz's Three Keys to Fairer Online Arguments: Wisdom, Justice, Charity",
     "Theodor Adorno: Unmasking Your 'Always-On' Hustle as False Freedom",
     "Arthur Schopenhauer: Why Your New Gadget Still Leaves You Wanting More",
     "Cut Through the Noise: Frege's Clarity for Your Next Online Debate",
@@ -257,14 +256,12 @@
     "How Whole-Brain Modelling Explains Your Late Night Career Dread",
     "How John Steinbeck and Ed Ricketts Solved My Dread of Future Planning",
     "How John Steinbeck and Ed Ricketts Cure Your Sunday Scaries",
-    "How John Steinbeck and Ed Ricketts Taught Me to Trust the Tide"
+    "How John Steinbeck and Ed Ricketts Taught Me to Trust the Tide",
+    "How Diogenes and a Ceramic Jar Cure Your Modern Status Anxiety"
   ],
   "_meta": {
-    "investing_progress": 125,
+    "investing_progress": 126,
     "recent_tickers": [
-      "NOBL",
-      "VIG",
-      "SCHD",
       "NOBL",
       "VYM",
       "SCHD",
@@ -276,7 +273,10 @@
       "HDV",
       "VIG",
       "SCHD",
-      "IVV"
+      "IVV",
+      "VONG",
+      "JEPI",
+      "SCHD"
     ],
     "recent_destinations": [
       "Krakow, Poland",
@@ -342,20 +342,20 @@
     ],
     "recent_openings": {
       "Passive Income Investing": [
-        "Decoding Total Return Versus Cash Payouts Sarah sits at her oak dining room table, reviewing her brokerage account statements while a winter rain taps against the window glass. She notices her technology holdings generat",
         "How Recent Corporate Shifts Impact Your Dividend Portfolio Stock markets never move in a straight line, and December brought a fresh reminder of how swiftly sentiment can change. Recent market commentary highlights poten",
         "Decoding the Mechanics of Cash Payouts Versus Stock Sales Stock markets recently extended gains as the broader market pushed higher before the holiday break, fueled by a U.S. and China trade truce extension. When you wat",
         "Shifting Market Realities For Large Real Estate Sellers Sitting at a kitchen table with a stack of closing documents after selling a property for two and a half million dollars brings an immediate wave of both relief and",
         "Understanding Dividend Irrelevance Theory in Long Term Investing Investors often argue fiercely about whether cash payouts or capital gains build better long term wealth. Nobel laureates Franco Modigliani and Merton Mill",
-        "Understanding Recent Holiday Market Declines Marcus sits at his kitchen table on a quiet December morning, staring at his laptop screen as financial news anchors debate the absence of the traditional year end market surg"
+        "Understanding Recent Holiday Market Declines Marcus sits at his kitchen table on a quiet December morning, staring at his laptop screen as financial news anchors debate the absence of the traditional year end market surg",
+        "Understanding Tax Loss Harvesting in Your Investment Journey How do wealthy investors lower their tax bills while keeping their long term portfolios fully invested? Tax loss harvesting is a strategy where you intentional"
       ],
       "World News Simplified": [
-        "Ukraine strikes the Crimean Bridge with missiles, halting rail traffic. The Maldives releases 16th-century documents to claim the Chagos Islands. Australia suffers a wave of cyber-attacks affecting major retailers and Ho",
         "Global events often hinge on quiet administrative decisions and technical tests that rarely make the main evening news broadcast. From high stakes artificial intelligence laboratory audits to controversial real estate tr",
         "Canada Urges Cash Backups Amid Cyber Attack Warnings Ottawa recently advised Canadian residents to keep a modest amount of physical cash on hand. The warning points to potential cyber attacks or digital outages that coul",
         "Global markets face a wave of structural shifts as major corporate buyouts, escalating trade restrictions, and renewed military conflicts reshape international relations. These events demonstrate how supply chain pressur",
         "Radomir Saičić wins the Serbian presidency with over 80 percent of the vote after a student-led movement. Ousted former Prime Minister Sheikh Hasina attempts to return to Bangladesh despite facing a death sentence. Presi",
-        "How Google Lost Gemini 4 Code in a Holiday Cyber Attack What happens when hackers manage to steal the core software behind some of the world's most advanced artificial intelligence models right during the Christmas holid"
+        "How Google Lost Gemini 4 Code in a Holiday Cyber Attack What happens when hackers manage to steal the core software behind some of the world's most advanced artificial intelligence models right during the Christmas holid",
+        "Global markets often react sharply when major political figures hold closed-door strategy sessions. This week brought a clear reminder of how geopolitical tension immediately translates to everyday financial pressure. Wh"
       ],
       "Wellness and Self-Care": [
         "Why do fresh produce sections at the grocery store cost a fortune compared to the middle aisles? Fresh items demand high labor, spoil quickly, and travel long distances. That adds a heavy markup to every single cart. Wha",
@@ -374,40 +374,40 @@
         "Most travelers assume that planning an unforgettable vacation requires seeking out entirely untouched landscapes where no crowds ever tread. That expectation ignores how deeply rewarding it is to explore places carrying "
       ],
       "Philosophy for Modern Life": [
-        "The blue glow of your smartphone illuminates the dark bedroom at eleven o'clock at night. Your thumbs hover furiously over the glass screen while you draft a blistering three-paragraph response to a stranger on an online",
         "The Sea of Cortez and the Weight of Overthinking In the early spring of 1940, the American novelist John Steinbeck sailed the turbulent waters of the Gulf of California, also known as the Sea of Cortez, alongside his clo",
         "Why do your long-term career predictions always seem to trigger intense anxiety late at night? Human brains are built to forecast an uncertain future using difficult past experiences, which often traps us in loops of wor",
         "The blue digital glow of an alarm clock reads exactly 3:14 AM in a quiet bedroom. Staring at the ceiling, a heavy knot tightens in the chest while mapping out career projections, financial safety nets, and five-year goal",
         "The alarm rings at 7:00 AM on Sunday, and instead of enjoying your morning coffee, your chest tightens. You are already calculating the deadlines, performance reviews, and client emails waiting for you on Monday morning.",
-        "The morning coffee drips slowly into the glass carafe while the kitchen window fogs up against the chill of a Tuesday dawn. On the counter sits a notebook open to a messy list of quarterly career milestones, savings targ"
+        "The morning coffee drips slowly into the glass carafe while the kitchen window fogs up against the chill of a Tuesday dawn. On the counter sits a notebook open to a messy list of quarterly career milestones, savings targ",
+        "A polished corporate desk piled high with quarterly reports is a very different thing from a cracked ceramic storage jar rolling around the streets of ancient Athens. Yet both objects represent our desperate human attemp"
       ]
     },
     "last_opening_style": {
-      "Passive Income Investing": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
-      "World News Simplified": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences.",
+      "Passive Income Investing": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences.",
+      "World News Simplified": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
       "Wellness and Self-Care": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
       "Travel & Hidden Gems": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
-      "Philosophy for Modern Life": "Open by describing one specific tangible detail (a place, an object, a time of day, a routine) that grounds the topic immediately."
+      "Philosophy for Modern Life": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic."
     },
     "last_sentence_rhythm": {
-      "Passive Income Investing": "Deliberately alternate between very short sentences and longer explanatory ones.",
-      "World News Simplified": "Favor longer, flowing sentences that connect ideas together, while staying clear.",
+      "Passive Income Investing": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
+      "World News Simplified": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
       "Wellness and Self-Care": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
       "Travel & Hidden Gems": "Deliberately alternate between very short sentences and longer explanatory ones.",
-      "Philosophy for Modern Life": "Favor longer, flowing sentences that connect ideas together, while staying clear."
+      "Philosophy for Modern Life": "Favor short, punchy sentences throughout. Break ideas into small pieces."
     },
     "last_structure": {
-      "Passive Income Investing": "Order: Market News → Investing Concept → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a heading written fresh for this post (not the generic part names).",
-      "Philosophy for Modern Life": "Layout: problem first. Open with a specific, relatable modern situation, then bring in the thinker as an unexpected answer to it, then show where the idea is limited or where critics push back. Use <h2> sections.",
+      "Passive Income Investing": "Order: Investing Concept first (connect it to today's market in one line) → Market News → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a fresh heading.",
+      "Philosophy for Modern Life": "Layout: one idea, three situations. Explain the thinker's core idea briefly, then apply it to three different concrete modern situations, each under its own <h2>.",
       "Travel & Hidden Gems": "Layout: theme-led comparison.\n- Pick one concrete theme that genuinely links the 3 destinations (e.g. a type of food, a slow-travel style, a season, a transport experience) and state it in the first two sentences.\n- Each destination gets an <h2> framed around how it delivers that theme, with specific named places and a practical tip.\n- End with an <h2> that helps the reader choose between them (\"pick X if..., pick Y if...\"), including safety and approximate costs for each.",
-      "World News Simplified": "Layout: one lead story, then briefs.\n1. Open straight into the single most important story and give it roughly half the post under its own <h2>, with real context and background.\n2. Then an <h2> for shorter briefs: 2-4 other stories, each as its own <h3> with 1 short paragraph.\n3. End with one short paragraph (no heading) on what to watch in the coming days. No numbered headline list in this layout.",
+      "World News Simplified": "Layout: theme-first.\n1. Open with 2-3 sentences stating the single theme that links today's 3-4 stories.\n2. Each story gets an <h2> written as the question a reader would actually ask about it (e.g. \"Why are rice prices jumping in Japan?\"), answered directly in the first sentence under it.\n3. Close with a <ul> of 2-3 concrete \"what this could mean next\" points. No separate closing heading needed.",
       "Wellness and Self-Care": "Layout: belief vs evidence. Open with what most people assume about this topic, then use <h2> sections to walk through what the evidence actually suggests and what a sensible person could do differently."
     },
     "last_posted_at": {
-      "Passive Income Investing": "2026-12-29T18:44:31",
-      "Philosophy for Modern Life": "2026-12-29T18:44:55",
+      "Passive Income Investing": "2026-12-31T18:34:29",
+      "Philosophy for Modern Life": "2026-12-31T18:34:52",
       "Travel & Hidden Gems": "2026-12-30T23:07:24",
-      "World News Simplified": "2026-12-30T23:06:17",
+      "World News Simplified": "2026-12-31T18:35:10",
       "Wellness and Self-Care": "2026-12-30T23:06:59"
     }
   }
