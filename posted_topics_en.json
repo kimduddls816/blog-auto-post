@@ -1,6 +1,5 @@
 {
   "Passive Income Investing": [
-    "Steady Wealth: Navigating Global Supply Chains for Passive Income",
     "Building Passive Income: Commodity Cycles, DRIPs, and Smart ETFs",
     "Passive Income Foundations: From Startups to Smart ETF Investing",
     "Building Steady Income: IPOs, Preferred Stocks, and Smart ETFs",
@@ -49,7 +48,8 @@
     "Transitioning From Real Estate To Dividend Stocks For Income",
     "How Dividend Irrelevance Theory Explains Your Portfolio",
     "Navigating Holiday Market Dips And Long Term Wealth Building",
-    "How Tax Loss Harvesting Supercharges Your Long Term Portfolio"
+    "How Tax Loss Harvesting Supercharges Your Long Term Portfolio",
+    "Navigating Tax-Loss Selling and Steady Dividend Growth"
   ],
   "World News Simplified": [
     "Yemen Conflict Threatens Bab al-Mandab Oil Shipping",
@@ -104,7 +104,6 @@
     "Why Oil Prices Jumped 6 Percent After US Talks on Iran"
   ],
   "Wellness and Self-Care": [
-    "7-Day Pantry Challenge: Crafting Healthy Meals from Canned and Frozen Foods",
     "GLP-1s and Bone Health: What a 2026 Study on 147,000 Adults Suggests",
     "Unlock Menopause Insights with Apple Watch, Oura, Whoop Features",
     "Supporting Bone Health While on GLP-1s: Insights from 2026 Research",
@@ -153,10 +152,10 @@
     "Can Allulose Sweetener Cause Stomach Pain and Digestive Trouble?",
     "Why Hangover Supplements Often Fail to Stop Next-Day Misery",
     "Why Topical Creatine Is Moving From Workout Bags to Skincare",
-    "Why NAD Plus Supplements Lack Human Proof for Energy Claims"
+    "Why NAD Plus Supplements Lack Human Proof for Energy Claims",
+    "Build Muscle and Lose Weight With a 4-Week Dumbbell Routine"
   ],
   "Travel & Hidden Gems": [
-    "Puebla's Artisan Rhythms, Tasmania's Untamed Shores, and Bologna's Culinary Heart",
     "From Salem's 400-Year History to Gabon's Spirit Rituals and Peru's Wild Research",
     "Wander Matera's Ancient Caves, Chefchaouen's Blue Alleys, and Havana's Classic Cars",
     "Discover Medellín's New Flavors, Glasgow's Cultural Vibe, and Hanoi's Dynamic Streets",
@@ -205,7 +204,8 @@
     "Walking Through Civita di Bagnoregio and Two Quiet Italian Escapes",
     "Why Mexico City, Tuscia, and Chania Offer Better Spring Escapes",
     "Quito, Umbria, and Istanbul: Three Trips to Book Right Now",
-    "Why Rabaul, Dublin, and Yellowstone Offer Three Radically Different Escapes"
+    "Why Rabaul, Dublin, and Yellowstone Offer Three Radically Different Escapes",
+    "Yellowstone, Rabaul, and Dublin: Three Distinct Escapes"
   ],
   "Philosophy for Modern Life": [
     "Theodor Adorno: Unmasking Your 'Always-On' Hustle as False Freedom",
@@ -260,11 +260,8 @@
     "How Diogenes and a Ceramic Jar Cure Your Modern Status Anxiety"
   ],
   "_meta": {
-    "investing_progress": 126,
+    "investing_progress": 127,
     "recent_tickers": [
-      "NOBL",
-      "VYM",
-      "SCHD",
       "NOBL",
       "VYM",
       "VIG",
@@ -276,12 +273,12 @@
       "IVV",
       "VONG",
       "JEPI",
-      "SCHD"
+      "SCHD",
+      "VIG",
+      "SCHD",
+      "SDY"
     ],
     "recent_destinations": [
-      "Krakow, Poland",
-      "Udaipur, India",
-      "San Miguel de Allende, Mexico",
       "Don-Aryk/Central Asia, Kyrgyzstan",
       "Barbuda, Antigua and Barbuda",
       "Palisade, Colorado, USA",
@@ -338,16 +335,19 @@
       "Istanbul, Türkiye",
       "Rabaul, Papua New Guinea",
       "Dublin, Ireland",
-      "Yellowstone National Park, United States"
+      "Yellowstone National Park, United States",
+      "Yellowstone National Park, United States",
+      "Rabaul, Papua New Guinea",
+      "Dublin, Ireland"
     ],
     "recent_openings": {
       "Passive Income Investing": [
-        "How Recent Corporate Shifts Impact Your Dividend Portfolio Stock markets never move in a straight line, and December brought a fresh reminder of how swiftly sentiment can change. Recent market commentary highlights poten",
         "Decoding the Mechanics of Cash Payouts Versus Stock Sales Stock markets recently extended gains as the broader market pushed higher before the holiday break, fueled by a U.S. and China trade truce extension. When you wat",
         "Shifting Market Realities For Large Real Estate Sellers Sitting at a kitchen table with a stack of closing documents after selling a property for two and a half million dollars brings an immediate wave of both relief and",
         "Understanding Dividend Irrelevance Theory in Long Term Investing Investors often argue fiercely about whether cash payouts or capital gains build better long term wealth. Nobel laureates Franco Modigliani and Merton Mill",
         "Understanding Recent Holiday Market Declines Marcus sits at his kitchen table on a quiet December morning, staring at his laptop screen as financial news anchors debate the absence of the traditional year end market surg",
-        "Understanding Tax Loss Harvesting in Your Investment Journey How do wealthy investors lower their tax bills while keeping their long term portfolios fully invested? Tax loss harvesting is a strategy where you intentional"
+        "Understanding Tax Loss Harvesting in Your Investment Journey How do wealthy investors lower their tax bills while keeping their long term portfolios fully invested? Tax loss harvesting is a strategy where you intentional",
+        "Understanding Dividend Irrelevance and Corporate Payouts Receiving a quarterly cash payout feels entirely different from manually selling a fraction of your holdings on an exchange. Many investors view cash distributions"
       ],
       "World News Simplified": [
         "Global events often hinge on quiet administrative decisions and technical tests that rarely make the main evening news broadcast. From high stakes artificial intelligence laboratory audits to controversial real estate tr",
@@ -358,20 +358,20 @@
         "Global markets often react sharply when major political figures hold closed-door strategy sessions. This week brought a clear reminder of how geopolitical tension immediately translates to everyday financial pressure. Wh"
       ],
       "Wellness and Self-Care": [
-        "Why do fresh produce sections at the grocery store cost a fortune compared to the middle aisles? Fresh items demand high labor, spoil quickly, and travel long distances. That adds a heavy markup to every single cart. Wha",
         "Most people assume that building stronger glutes requires heavy barbell hip thrusts or deep Bulgarian split squats. In reality, traditional lower body routines often miss an essential plane of motion entirely by ignoring",
         "A home baker in Chicago pours a white crystalline powder into a bowl of morning oatmeal, hoping to cut sugar without sacrificing sweetness. Within an hour, a sharp cramp hits the lower abdomen, accompanied by unexpected ",
         "A foil packet of chewable tablets sits on a bathroom counter at two in the morning, right beside an empty pint glass. You swallow them with a quick gulp of tap water, hoping to bypass the inevitable headache, nausea, and",
         "Most people assume that creatine monohydrate powder belongs exclusively in a shaker bottle next to the gym weights, meant only for building muscle mass and boosting athletic output. In reality, the famous compound is cur",
-        "A health journalist walks down the bright aisle of a neighborhood Walgreens, scanning colorful bottles while searching for a quick mental boost on a stressful afternoon. That fleeting urge to grab a probiotic or a metabo"
+        "A health journalist walks down the bright aisle of a neighborhood Walgreens, scanning colorful bottles while searching for a quick mental boost on a stressful afternoon. That fleeting urge to grab a probiotic or a metabo",
+        "A pair of dumbbells sitting in the corner of a living room can change how your body handles fat loss. Most people think shedding pounds requires endless hours on a treadmill or a complicated gym membership. That approach"
       ],
       "Travel & Hidden Gems": [
-        "Travel planning usually relies on the promise of effortless perfection where every transfer connects and every view matches the brochure. That expectation ignores the logistical grit required to reach genuinely compellin",
         "A solo traveler unzips a windbreaker to catch the first mild sea breeze of the year, leaving behind the dreary frost of late winter while watching wooden fishing boats rock against the harbor wall. Shoulder-season coasta",
         "Discovering the Medieval Canyons of Civita di Bagnoregio Most travelers assume that exploring the Italian countryside requires renting a car and driving aimlessly through rolling vineyards until you stumble upon a sleepy",
         "Chasing Spring Warmth in Mexico City, Tuscia, and Chania Planning a shoulder season trip feels entirely different from booking a peak summer getaway, trading frantic crowds for lingering lunches and unhurried afternoons.",
         "A weary traveler drops her canvas bag onto the mosaic tile floor of Casa Gangotena in Quito, watching the afternoon mist roll over the historic rooftops of the Old Town while a waiter pours a cup of hot, spiced herbal te",
-        "Most travelers assume that planning an unforgettable vacation requires seeking out entirely untouched landscapes where no crowds ever tread. That expectation ignores how deeply rewarding it is to explore places carrying "
+        "Most travelers assume that planning an unforgettable vacation requires seeking out entirely untouched landscapes where no crowds ever tread. That expectation ignores how deeply rewarding it is to explore places carrying ",
+        "Planning your next getaway means looking past the usual tourist hubs and focusing on places that offer real depth, distinct history, and unmatched landscapes. Whether you want wide open wilderness, volcanic island histor"
       ],
       "Philosophy for Modern Life": [
         "The Sea of Cortez and the Weight of Overthinking In the early spring of 1940, the American novelist John Steinbeck sailed the turbulent waters of the Gulf of California, also known as the Sea of Cortez, alongside his clo",
@@ -383,32 +383,32 @@
       ]
     },
     "last_opening_style": {
-      "Passive Income Investing": "Open with a plain question a real reader would type into a search engine about this topic, then answer it directly in the next two sentences.",
+      "Passive Income Investing": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic.",
       "World News Simplified": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
-      "Wellness and Self-Care": "Open with one specific, concrete scene or moment involving a person (clearly illustrative, not a fake real person) doing something related to the topic. No abstract framing.",
-      "Travel & Hidden Gems": "Open with a common belief about the topic and, in the next sentence, show where it falls short.",
+      "Wellness and Self-Care": "Open mid-thought, dropping the reader straight into the core idea with no throat-clearing.",
+      "Travel & Hidden Gems": "Open with a specific fact or number, but ONLY if that fact appears in the trend article summaries provided. If none is available there, open with a concrete scene instead.",
       "Philosophy for Modern Life": "Open with a direct, concrete comparison between two specific things (not abstract concepts) that sets up the topic."
     },
     "last_sentence_rhythm": {
-      "Passive Income Investing": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
+      "Passive Income Investing": "Deliberately alternate between very short sentences and longer explanatory ones.",
       "World News Simplified": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
-      "Wellness and Self-Care": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
-      "Travel & Hidden Gems": "Deliberately alternate between very short sentences and longer explanatory ones.",
+      "Wellness and Self-Care": "Deliberately alternate between very short sentences and longer explanatory ones.",
+      "Travel & Hidden Gems": "Favor short, punchy sentences throughout. Break ideas into small pieces.",
       "Philosophy for Modern Life": "Favor short, punchy sentences throughout. Break ideas into small pieces."
     },
     "last_structure": {
-      "Passive Income Investing": "Order: Investing Concept first (connect it to today's market in one line) → Market News → New Asset Spotlight → ETF Picks. Each part under its own <h2> with a fresh heading.",
+      "Passive Income Investing": "Order: Investing Concept → New Asset Spotlight → Market News → ETF Picks, where the ETF picks explicitly follow from the market news just discussed. Each part under its own <h2> with a fresh heading. Present the 3 ETF picks as short paragraphs, not a bullet list.",
       "Philosophy for Modern Life": "Layout: one idea, three situations. Explain the thinker's core idea briefly, then apply it to three different concrete modern situations, each under its own <h2>.",
-      "Travel & Hidden Gems": "Layout: theme-led comparison.\n- Pick one concrete theme that genuinely links the 3 destinations (e.g. a type of food, a slow-travel style, a season, a transport experience) and state it in the first two sentences.\n- Each destination gets an <h2> framed around how it delivers that theme, with specific named places and a practical tip.\n- End with an <h2> that helps the reader choose between them (\"pick X if..., pick Y if...\"), including safety and approximate costs for each.",
+      "Travel & Hidden Gems": "Layout: three equal destinations.\n- One short connecting idea, then each of the 3 destinations under its own <h2> (destination name in the heading).\n- For each: what makes it special, one or two specific named neighborhoods or landmarks, how to get there, one practical tip, plus a short practical block covering safety level for travelers and approximate cost level (a meal and a night's stay as ranges). Title that block differently for each destination, or fold it into the paragraph.",
       "World News Simplified": "Layout: theme-first.\n1. Open with 2-3 sentences stating the single theme that links today's 3-4 stories.\n2. Each story gets an <h2> written as the question a reader would actually ask about it (e.g. \"Why are rice prices jumping in Japan?\"), answered directly in the first sentence under it.\n3. Close with a <ul> of 2-3 concrete \"what this could mean next\" points. No separate closing heading needed.",
-      "Wellness and Self-Care": "Layout: belief vs evidence. Open with what most people assume about this topic, then use <h2> sections to walk through what the evidence actually suggests and what a sensible person could do differently."
+      "Wellness and Self-Care": "Layout: deep dive. Explain what the new research or trend actually found (only as described in the source summary), what it does NOT show, and how to apply it, each under its own <h2>."
     },
     "last_posted_at": {
-      "Passive Income Investing": "2026-12-31T18:34:29",
+      "Passive Income Investing": "2027-01-01T18:48:51",
       "Philosophy for Modern Life": "2026-12-31T18:34:52",
-      "Travel & Hidden Gems": "2026-12-30T23:07:24",
+      "Travel & Hidden Gems": "2027-01-01T18:48:29",
       "World News Simplified": "2026-12-31T18:35:10",
-      "Wellness and Self-Care": "2026-12-30T23:06:59"
+      "Wellness and Self-Care": "2027-01-01T18:48:07"
     }
   }
 }
